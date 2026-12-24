@@ -1,0 +1,100 @@
+{
+  "description": "Master non-repeating topic registry for @Lessplained (synced with live Google Sheet + live YouTube channel as of 2026-12-24).",
+  "liveSheetUrl": "https://docs.google.com/spreadsheets/d/1ew81ivEAmElaWi7EygYbgsMmPWIvJ7UwQuFqtvVILso/edit?gid=0#gid=0",
+  "channelUrl": "https://www.youtube.com/@Lessplained",
+  "lastSyncedUtc": "2026-12-24",
+  "reservedEpisodes": [
+    {
+      "id": "ep01",
+      "slug": "why-your-body-clock-isnt-24-hours",
+      "topic": "The 1962 Cave Experiment That Proved Your Body Clock Isn't 24 Hours (Michel Siffre)",
+      "niche": "Human Body & Psychology / Strange History",
+      "score": 49,
+      "used": true,
+      "folder": "episodes/ep01"
+    }
+  ],
+  "blockedExistingTopics": {
+    "liveGoogleSheet": [
+      "The Lake That Killed 1,746 People Overnight (Lake Nyos / Globalwire)"
+    ],
+    "youtubeChannel": [
+      "QWERTY Was Never Built to Slow You Down (1873 Truth)",
+      "Why You Remember Nothing Before Age 3 (Childhood Amnesia / Yale)",
+      "The Sun's Air Is 300x Hotter (Solar Corona Heating)",
+      "Why 1,000 Tonnes of Train Never Leave the Rails (Conical Wheels)",
+      "Antikythera: The 2,000-Year-Old Shipwreck Computer",
+      "Why Skyscrapers Hide a 660-Tonne Golden Ball (Taipei 101 Tuned Mass Damper)",
+      "How Shazam Recognizes Any Song in 3 Seconds Over Crowd Noise",
+      "How a Chocolate Bar Measures Light",
+      "How do clouds make rain?",
+      "How do colors influence our feelings?",
+      "How do plants grow?",
+      "Why do we have seasons?",
+      "How do sounds travel through the air?",
+      "How do babies learn to talk?",
+      "What That Tiny Hole in Your Airplane Window Actually Does / Why Airplane Windows Are Never Square",
+      "Why the Eiffel Tower Grows +15 cm Taller Every Summer",
+      "Why Time Feels Faster As You Age",
+      "Why Manhole Covers Are Never Square",
+      "Every Ramen Style Explained in 60 Seconds",
+      "Where Does Your Text Actually Go?",
+      "How Do Cats Always Land on Their Feet?",
+      "Why do we forget things over time?",
+      "How Your Ears Keep You Balanced?",
+      "How we use maggots to treat necrotic tissue safely?",
+      "Why do people follow rules in a game?"
+    ]
+  },
+  "backlog": [
+    {
+      "id": "cand02",
+      "niche": "Space Physics & Human Survival",
+      "topic": "Why Astronauts' Fluids Boil at 19,000 Meters (The Armstrong Limit & 1966 Jim LeBlanc Vacuum Accident)",
+      "score": 48,
+      "used": false
+    },
+    {
+      "id": "cand03",
+      "niche": "Strange History & Hidden Engineering",
+      "topic": "The 1919 Boston Molasses Flood That Rewrote American Building Codes",
+      "score": 47,
+      "used": false
+    },
+    {
+      "id": "cand04",
+      "niche": "Hidden Engineering & Human Physiology",
+      "topic": "Why 1904 NYC Subway Workers Got the Bends — And Why Rising Slower Made It Worse",
+      "score": 45,
+      "used": false
+    },
+    {
+      "id": "ep02",
+      "niche": "Everyday Science & Physics",
+      "topic": "Why Boiling Water Makes Different Sounds As It Heats Up",
+      "score": 43,
+      "used": false
+    },
+    {
+      "id": "ep03",
+      "niche": "Everyday Science & Physics",
+      "topic": "Why Wet Sand Turns Brighter When You Step On It (Dilatancy)",
+      "score": 44,
+      "used": false
+    },
+    {
+      "id": "ep06",
+      "niche": "Weird Tech & History",
+      "topic": "How Ancient Romans Made Self-Healing Concrete Stronger Than Ours",
+      "score": 45,
+      "used": false
+    },
+    {
+      "id": "ep09",
+      "niche": "Human Body & Psychology",
+      "topic": "Why Your Brain Deletes 40 Minutes of Sight Every Single Day (Saccadic Masking)",
+      "score": 44,
+      "used": false
+    }
+  ]
+}

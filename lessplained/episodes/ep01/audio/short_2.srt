@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,874
+Your eyes carry light sensors that cannot see a single image.
+
+2
+00:00:03,954 --> 00:00:07,481
+Yet without them your brain loses track of day and night.
+
+3
+00:00:07,561 --> 00:00:09,675
+They are called ipRGCs.
+
+4
+00:00:09,755 --> 00:00:15,357
+They contain melanopsin, tuned to blue light around 480 nm.
+
+5
+00:00:15,437 --> 00:00:16,852
+They do not help you see.
+
+6
+00:00:16,932 --> 00:00:18,588
+They only measure brightness.
+
+7
+00:00:18,668 --> 00:00:22,693
+When blue light hits them, they fire a direct line to your brain.
+
+8
+00:00:22,773 --> 00:00:23,937
+A private channel.
+
+9
+00:00:24,017 --> 00:00:28,335
+That master clock is the suprachiasmatic nucleus, the SCN.
+
+10
+00:00:28,415 --> 00:00:31,375
+Ten thousand neurons above the optic chiasm.
+
+11
+00:00:31,455 --> 00:00:32,944
+Now think about the blind.
+
+12
+00:00:33,024 --> 00:00:36,413
+If those cells fail, the brain never gets the reset.
+
+13
+00:00:36,493 --> 00:00:42,197
+More than half of totally blind people develop Non-Twenty-Four-Hour Sleep-Wake Disorder.
+
+14
+00:00:42,277 --> 00:00:43,671
+So the clock is real.
+
+15
+00:00:43,751 --> 00:00:44,814
+It is fragile.
+
+16
+00:00:44,894 --> 00:00:46,271
+And it is light-driven.
+
+17
+00:00:46,351 --> 00:00:48,637
+Which means your screens are not neutral.
+
+18
+00:00:48,717 --> 00:00:52,028
+A blue screen at night is a biological signal.
+
+19
+00:00:52,108 --> 00:00:56,431
+So when the light returns, remember the hidden signal: the secret is that

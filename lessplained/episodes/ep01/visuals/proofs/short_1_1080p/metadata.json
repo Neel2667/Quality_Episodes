@@ -1,0 +1,561 @@
+[
+  {
+    "file": "S1_01_S1_01a_1.73.jpg",
+    "t": 1.7275,
+    "scene": "S1_01",
+    "shot": "S1_01a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 155.11000061035156,
+        "h": 50.4,
+        "text": "AUG 20"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "geologist expected two",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_01_S1_01b_5.18.jpg",
+    "t": 5.1825,
+    "scene": "S1_01",
+    "shot": "S1_01b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "frozen cave.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_02_S1_02a_8.64.jpg",
+    "t": 8.6375,
+    "scene": "S1_02",
+    "shot": "S1_02a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 220.9600067138672,
+        "h": 50.4,
+        "text": "NO CLOCK"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Michel Siffre was",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_02_S1_02b_12.09.jpg",
+    "t": 12.092500000000001,
+    "scene": "S1_02",
+    "shot": "S1_02b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "in the Alps.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_03_S1_03a_15.55.jpg",
+    "t": 15.5475,
+    "scene": "S1_03",
+    "shot": "S1_03a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 129.39999389648438,
+        "h": 50.4,
+        "text": "SEP 14"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "He lived there",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_03_S1_03b_19.00.jpg",
+    "t": 19.002499999999998,
+    "scene": "S1_03",
+    "shot": "S1_03b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "the team called",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_04_S1_04a_22.46.jpg",
+    "t": 22.4575,
+    "scene": "S1_04",
+    "shot": "S1_04a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 168.5500030517578,
+        "h": 50.4,
+        "text": "63 DAYS"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "it was August",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_04_S1_04b_25.91.jpg",
+    "t": 25.912499999999998,
+    "scene": "S1_04",
+    "shot": "S1_04b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "An entire month,",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_05_S1_05a_29.37.jpg",
+    "t": 29.3675,
+    "scene": "S1_05",
+    "shot": "S1_05a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 303.45001220703125,
+        "h": 50.4,
+        "text": "25 DAYS GONE"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "the strange part.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_05_S1_05b_32.82.jpg",
+    "t": 32.8225,
+    "scene": "S1_05",
+    "shot": "S1_05b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": null,
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_06_S1_06a_36.28.jpg",
+    "t": 36.277499999999996,
+    "scene": "S1_06",
+    "shot": "S1_06a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 306.260009765625,
+        "h": 50.4,
+        "text": "NOT 24 HOURS"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Without sunlight, it",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_06_S1_06b_39.73.jpg",
+    "t": 39.7315,
+    "scene": "S1_06",
+    "shot": "S1_06b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Your brain does",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_07_S1_07a_43.19.jpg",
+    "t": 43.1865,
+    "scene": "S1_07",
+    "shot": "S1_07a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 197.99000549316406,
+        "h": 50.4,
+        "text": "IT DRIFTS"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "little late.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_07_S1_07b_46.64.jpg",
+    "t": 46.6415,
+    "scene": "S1_07",
+    "shot": "S1_07b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "not lose 25",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_08_S1_08a_50.10.jpg",
+    "t": 50.0965,
+    "scene": "S1_08",
+    "shot": "S1_08a",
+    "composition": "macro",
+    "heroBox": {
+      "x": 87.37200000000001,
+      "y": 371.4600000000001,
+      "w": 908.2799999999997,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444442,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 252.6699981689453,
+        "h": 50.4,
+        "text": "FULL STORY"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "So if you",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S1_08_S1_08b_53.55.jpg",
+    "t": 53.5515,
+    "scene": "S1_08",
+    "shot": "S1_08b",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "the way back",
+      "alpha": 1
+    },
+    "endBadgeBox": {
+      "x": 216,
+      "y": 1026.6000000000001,
+      "w": 648,
+      "h": 145.8,
+      "text": "end_badge"
+    },
+    "subscribeBox": null
+  }
+]

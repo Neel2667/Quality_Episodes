@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    {
+      "archetype": "Hidden Flaw",
+      "text": "You trust a clock inside your skull every morning, yet in nineteen sixty-two a frozen Alpine cave exposed twenty-five missing days that shouldn't exist."
+    },
+    {
+      "archetype": "Failed Prediction",
+      "text": "In nineteen sixty-two, a twenty-three-year-old geologist expected two months inside a frozen cave, then swore it was still August twentieth."
+    },
+    {
+      "archetype": "Counter-Intuitive Fact",
+      "text": "Your eyes carry light sensors that cannot see a single image, yet without them your brain loses track of day and night."
+    },
+    {
+      "archetype": "High-Stakes Anomaly",
+      "text": "On September fourteenth, nineteen sixty-two, a phone call from a frozen Alpine cave exposed twenty-five missing days that never happened to anyone outside."
+    },
+    {
+      "archetype": "Direct Body/You Hook",
+      "text": "If you spent sixty-three days inside a dark cave without a watch, your own brain would silently steal twenty-five days from you."
+    }
+  ]
+}

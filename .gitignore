@@ -1,0 +1,20 @@
+# Build & runtime caches (keep deliverables tracked, keep heavy caches/models out of Git)
+.venv/
+.cache_models/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+tmp_render/
+/tmp_smoke/
+*.log
+
+# Heavy generated media — pipeline outputs only, never source assets.
+# GitHub blocks files >100 MB; these are all reproducible via
+# narration_pipeline.py -> audio_mix.py -> finalize_audio.py ->
+# build_visual_shots.py -> render_previews.py -> package_delivery.py.
+*.wav
+*.mp4
+*.zip
+!lessplained/assets/**/*.wav
+!lessplained/assets/**/*.mp3

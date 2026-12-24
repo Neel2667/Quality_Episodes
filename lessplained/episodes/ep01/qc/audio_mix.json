@@ -1,0 +1,120 @@
+{
+  "long": {
+    "voice_s": 561.43,
+    "master": "lessplained/episodes/ep01/audio/master/long_master_48k.wav",
+    "ebur128": {
+      "integrated": -14.6,
+      "true_peak": -1.1,
+      "lra": 2.4
+    },
+    "loudnorm_pass2": {
+      "input_i": "-20.71",
+      "input_tp": "-0.27",
+      "input_lra": "2.80",
+      "input_thresh": "-30.85",
+      "output_i": "-14.59",
+      "output_tp": "-1.10",
+      "output_lra": "2.40",
+      "output_thresh": "-24.72",
+      "normalization_type": "dynamic",
+      "target_offset": "0.09"
+    },
+    "stems": {
+      "voice": "lessplained/episodes/ep01/audio/voice/long_voice_norm_48k.wav",
+      "music": "lessplained/episodes/ep01/audio/music/long_music_48k.wav",
+      "sfx": "lessplained/episodes/ep01/audio/sfx/long_sfx_48k.wav"
+    },
+    "narration_duration_s": 561.434958,
+    "endcard_duration_s": 14.565042,
+    "duration_s": 576.0,
+    "narration_only_ebur128": {
+      "integrated": -14.6,
+      "true_peak": -1.1,
+      "lra": 2.3
+    },
+    "final_stems": {
+      "voice": "lessplained/episodes/ep01/audio/voice/long_voice_final_48k.wav",
+      "music": "lessplained/episodes/ep01/audio/music/long_music_final_48k.wav",
+      "sfx": "lessplained/episodes/ep01/audio/sfx/long_sfx_final_48k.wav"
+    },
+    "endcard_note": "Separate 14.565 s CC0 music endcard; narration and timing were regenerated from the corrected source."
+  },
+  "short_1": {
+    "voice_s": 55.28,
+    "master": "lessplained/episodes/ep01/audio/master/short_1_master_48k.wav",
+    "ebur128": {
+      "integrated": -14.6,
+      "true_peak": -1.1,
+      "lra": 1.8
+    },
+    "loudnorm_pass2": {
+      "input_i": "-20.87",
+      "input_tp": "-2.56",
+      "input_lra": "2.40",
+      "input_thresh": "-30.87",
+      "output_i": "-14.58",
+      "output_tp": "-1.10",
+      "output_lra": "1.50",
+      "output_thresh": "-24.58",
+      "normalization_type": "dynamic",
+      "target_offset": "0.08"
+    },
+    "stems": {
+      "voice": "lessplained/episodes/ep01/audio/voice/short_1_voice_norm_48k.wav",
+      "music": "lessplained/episodes/ep01/audio/music/short_1_music_48k.wav",
+      "sfx": "lessplained/episodes/ep01/audio/sfx/short_1_sfx_48k.wav"
+    }
+  },
+  "short_2": {
+    "voice_s": 56.43,
+    "master": "lessplained/episodes/ep01/audio/master/short_2_master_48k.wav",
+    "ebur128": {
+      "integrated": -14.6,
+      "true_peak": -1.1,
+      "lra": 1.8
+    },
+    "loudnorm_pass2": {
+      "input_i": "-21.29",
+      "input_tp": "-2.77",
+      "input_lra": "2.20",
+      "input_thresh": "-31.44",
+      "output_i": "-14.60",
+      "output_tp": "-1.10",
+      "output_lra": "1.90",
+      "output_thresh": "-24.76",
+      "normalization_type": "dynamic",
+      "target_offset": "0.10"
+    },
+    "stems": {
+      "voice": "lessplained/episodes/ep01/audio/voice/short_2_voice_norm_48k.wav",
+      "music": "lessplained/episodes/ep01/audio/music/short_2_music_48k.wav",
+      "sfx": "lessplained/episodes/ep01/audio/sfx/short_2_sfx_48k.wav"
+    }
+  },
+  "short_3": {
+    "voice_s": 55.81,
+    "master": "lessplained/episodes/ep01/audio/master/short_3_master_48k.wav",
+    "ebur128": {
+      "integrated": -14.5,
+      "true_peak": -1.1,
+      "lra": 1.7
+    },
+    "loudnorm_pass2": {
+      "input_i": "-20.85",
+      "input_tp": "-3.15",
+      "input_lra": "1.90",
+      "input_thresh": "-30.85",
+      "output_i": "-14.56",
+      "output_tp": "-1.10",
+      "output_lra": "1.50",
+      "output_thresh": "-24.56",
+      "normalization_type": "dynamic",
+      "target_offset": "0.06"
+    },
+    "stems": {
+      "voice": "lessplained/episodes/ep01/audio/voice/short_3_voice_norm_48k.wav",
+      "music": "lessplained/episodes/ep01/audio/music/short_3_music_48k.wav",
+      "sfx": "lessplained/episodes/ep01/audio/sfx/short_3_sfx_48k.wav"
+    }
+  }
+}

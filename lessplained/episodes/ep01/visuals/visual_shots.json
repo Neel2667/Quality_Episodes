@@ -1,0 +1,3838 @@
+{
+  "long": {
+    "id": "long",
+    "aspect": "16:9",
+    "fps": 24,
+    "preview": [
+      960,
+      540
+    ],
+    "prod": [
+      1920,
+      1080
+    ],
+    "duration_s": 576.0,
+    "narration_duration_s": 561.435,
+    "endcard_duration_s": 14.565,
+    "scenes": [
+      {
+        "id": "L01",
+        "t0": 0.0,
+        "duration": 17.34,
+        "world": "glacier_cavern",
+        "painter": "painter_ice",
+        "hero": "explorer_lantern_frozen_watch",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L01a",
+            "t0": 0.0,
+            "duration": 5.78,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "explorer_lantern_frozen_watch"
+          },
+          {
+            "id": "L01b",
+            "t0": 5.78,
+            "duration": 5.78,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "explorer_lantern_frozen_watch"
+          },
+          {
+            "id": "L01c",
+            "t0": 11.56,
+            "duration": 5.78,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "explorer_lantern_frozen_watch"
+          }
+        ],
+        "labels": [
+          {
+            "text": "25 DAYS LOST",
+            "t": 9.446,
+            "slot": "left"
+          }
+        ],
+        "rehook": "OPEN_LOOP_1",
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L02",
+        "t0": 17.34,
+        "duration": 20.978,
+        "world": "alps_surface",
+        "painter": "painter_alps",
+        "hero": "siffre_descent",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L02a",
+            "t0": 17.34,
+            "duration": 6.993,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "siffre_descent"
+          },
+          {
+            "id": "L02b",
+            "t0": 24.333,
+            "duration": 6.993,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "siffre_descent"
+          },
+          {
+            "id": "L02c",
+            "t0": 31.325,
+            "duration": 6.993,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "siffre_descent"
+          }
+        ],
+        "labels": [
+          {
+            "text": "SCARASSON ABYSS",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "130 M DEEP",
+            "t": 13.038,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L03",
+        "t0": 38.318,
+        "duration": 11.31,
+        "world": "cave_interior",
+        "painter": "painter_cave_arrival",
+        "hero": "cave_isolation",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L03a",
+            "t0": 38.318,
+            "duration": 5.655,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "cave_isolation"
+          },
+          {
+            "id": "L03b",
+            "t0": 43.973,
+            "duration": 5.655,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "cave_isolation"
+          }
+        ],
+        "labels": [
+          {
+            "text": "63 DAYS",
+            "t": 2.129,
+            "slot": "left"
+          },
+          {
+            "text": "NO CLOCK",
+            "t": 8.486,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L04",
+        "t0": 49.628,
+        "duration": 20.828,
+        "world": "cave_calendar",
+        "painter": "painter_cave_calendar",
+        "hero": "calendar_rift",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L04a",
+            "t0": 49.628,
+            "duration": 6.943,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "calendar_rift"
+          },
+          {
+            "id": "L04b",
+            "t0": 56.571,
+            "duration": 6.943,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "calendar_rift"
+          },
+          {
+            "id": "L04c",
+            "t0": 63.513,
+            "duration": 6.943,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "calendar_rift"
+          }
+        ],
+        "labels": [
+          {
+            "text": "AUG 20",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "SEP 14",
+            "t": 6.861,
+            "slot": "left"
+          },
+          {
+            "text": "25 DAYS GONE",
+            "t": 7.861,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L05",
+        "t0": 70.456,
+        "duration": 15.398,
+        "world": "bedroom_dawn",
+        "painter": "painter_room_healthy",
+        "hero": "healthy_person_clock",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L05a",
+            "t0": 70.456,
+            "duration": 5.133,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "healthy_person_clock"
+          },
+          {
+            "id": "L05b",
+            "t0": 75.589,
+            "duration": 5.133,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "healthy_person_clock"
+          },
+          {
+            "id": "L05c",
+            "t0": 80.721,
+            "duration": 5.133,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "healthy_person_clock"
+          }
+        ],
+        "labels": [
+          {
+            "text": "HEALTHY",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "YOUR CLOCK",
+            "t": 2.079,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L06",
+        "t0": 85.854,
+        "duration": 21.893,
+        "world": "cosmos_dial",
+        "painter": "painter_dial_misconception",
+        "hero": "dial_24_18",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L06a",
+            "t0": 85.854,
+            "duration": 7.298,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "dial_24_18"
+          },
+          {
+            "id": "L06b",
+            "t0": 93.152,
+            "duration": 7.298,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "dial_24_18"
+          },
+          {
+            "id": "L06c",
+            "t0": 100.449,
+            "duration": 7.298,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "dial_24_18"
+          }
+        ],
+        "labels": [
+          {
+            "text": "24 HOURS?",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "24.18 H",
+            "t": 9.908,
+            "slot": "left"
+          },
+          {
+            "text": "11 MIN/DAY",
+            "t": 13.284,
+            "slot": "left"
+          }
+        ],
+        "rehook": "OPEN_LOOP_2",
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L07",
+        "t0": 107.747,
+        "duration": 19.959,
+        "world": "research_lab",
+        "painter": "painter_lab_forced",
+        "hero": "forced_desynchrony",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L07a",
+            "t0": 107.747,
+            "duration": 6.653,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "forced_desynchrony"
+          },
+          {
+            "id": "L07b",
+            "t0": 114.4,
+            "duration": 6.653,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "forced_desynchrony"
+          },
+          {
+            "id": "L07c",
+            "t0": 121.053,
+            "duration": 6.653,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "forced_desynchrony"
+          }
+        ],
+        "labels": [
+          {
+            "text": "1999",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "28-HOUR DAY",
+            "t": 11.195,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L08",
+        "t0": 127.706,
+        "duration": 16.776,
+        "world": "cosmos_dial",
+        "painter": "painter_dial_study",
+        "hero": "study_result",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L08a",
+            "t0": 127.706,
+            "duration": 5.592,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "study_result"
+          },
+          {
+            "id": "L08b",
+            "t0": 133.298,
+            "duration": 5.592,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "study_result"
+          },
+          {
+            "id": "L08c",
+            "t0": 138.89,
+            "duration": 5.592,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "study_result"
+          }
+        ],
+        "labels": [
+          {
+            "text": "24.18 H",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "BOTH AGES",
+            "t": 6.366,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L09",
+        "t0": 144.482,
+        "duration": 11.929,
+        "world": "neural_path",
+        "painter": "painter_neural_reset",
+        "hero": "light_reset",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L09a",
+            "t0": 144.482,
+            "duration": 5.965,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "light_reset"
+          },
+          {
+            "id": "L09b",
+            "t0": 150.447,
+            "duration": 5.964,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "light_reset"
+          }
+        ],
+        "labels": [
+          {
+            "text": "LIGHT RESETS",
+            "t": 8.994,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L10",
+        "t0": 156.411,
+        "duration": 16.893,
+        "world": "cave_interior",
+        "painter": "painter_cave_count",
+        "hero": "counting_hands",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L10a",
+            "t0": 156.411,
+            "duration": 5.631,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "counting_hands"
+          },
+          {
+            "id": "L10b",
+            "t0": 162.042,
+            "duration": 5.631,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "counting_hands"
+          },
+          {
+            "id": "L10c",
+            "t0": 167.673,
+            "duration": 5.631,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "counting_hands"
+          }
+        ],
+        "labels": [
+          {
+            "text": "COUNT 120",
+            "t": 5.592,
+            "slot": "left"
+          },
+          {
+            "text": "5 MINUTES",
+            "t": 11.946,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L11",
+        "t0": 173.304,
+        "duration": 21.266,
+        "world": "cave_cycle",
+        "painter": "painter_cave_cycle",
+        "hero": "sleep_cycle",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L11a",
+            "t0": 173.304,
+            "duration": 7.089,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "sleep_cycle"
+          },
+          {
+            "id": "L11b",
+            "t0": 180.393,
+            "duration": 7.089,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "sleep_cycle"
+          },
+          {
+            "id": "L11c",
+            "t0": 187.481,
+            "duration": 7.089,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "sleep_cycle"
+          }
+        ],
+        "labels": [
+          {
+            "text": "24.5 H",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "NO SUN",
+            "t": 4.809,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L12",
+        "t0": 194.57,
+        "duration": 11.366,
+        "world": "neural_path",
+        "painter": "painter_neural_scn",
+        "hero": "scn_cluster",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L12a",
+            "t0": 194.57,
+            "duration": 5.683,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "scn_cluster"
+          },
+          {
+            "id": "L12b",
+            "t0": 200.253,
+            "duration": 5.683,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "scn_cluster"
+          }
+        ],
+        "labels": [
+          {
+            "text": "SCN",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "10,000 NEURONS",
+            "t": 0.0,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L13",
+        "t0": 205.936,
+        "duration": 27.29,
+        "world": "macro_eye",
+        "painter": "painter_eye_cutaway",
+        "hero": "eye_cutaway",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L13a",
+            "t0": 205.936,
+            "duration": 6.822,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "eye_cutaway"
+          },
+          {
+            "id": "L13b",
+            "t0": 212.758,
+            "duration": 6.823,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "eye_cutaway"
+          },
+          {
+            "id": "L13c",
+            "t0": 219.581,
+            "duration": 6.822,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "eye_cutaway"
+          },
+          {
+            "id": "L13d",
+            "t0": 226.404,
+            "duration": 6.822,
+            "focus": "return",
+            "composition": "return",
+            "camera": {
+              "zoom": 1.08,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "settle",
+              "orbit"
+            ],
+            "hero": "eye_cutaway"
+          }
+        ],
+        "labels": [
+          {
+            "text": "ipRGCs",
+            "t": 7.607,
+            "slot": "left"
+          },
+          {
+            "text": "480 NM",
+            "t": 23.9,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L14",
+        "t0": 233.226,
+        "duration": 15.736,
+        "world": "neural_path",
+        "painter": "painter_neural_private",
+        "hero": "private_channel",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L14a",
+            "t0": 233.226,
+            "duration": 5.245,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "private_channel"
+          },
+          {
+            "id": "L14b",
+            "t0": 238.471,
+            "duration": 5.245,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "private_channel"
+          },
+          {
+            "id": "L14c",
+            "t0": 243.717,
+            "duration": 5.245,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "private_channel"
+          }
+        ],
+        "labels": [
+          {
+            "text": "PRIVATE CHANNEL",
+            "t": 4.749,
+            "slot": "left"
+          },
+          {
+            "text": "LIGHT RESET",
+            "t": 12.457,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L15",
+        "t0": 248.962,
+        "duration": 13.27,
+        "world": "blind_darkness",
+        "painter": "painter_dark_missing",
+        "hero": "missing_sensor",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L15a",
+            "t0": 248.962,
+            "duration": 6.635,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "missing_sensor"
+          },
+          {
+            "id": "L15b",
+            "t0": 255.597,
+            "duration": 6.635,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "missing_sensor"
+          }
+        ],
+        "labels": [
+          {
+            "text": "NO RESET",
+            "t": 1.967,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L16",
+        "t0": 262.232,
+        "duration": 16.873,
+        "world": "non24_drift",
+        "painter": "painter_dark_non24",
+        "hero": "non24_drift",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L16a",
+            "t0": 262.232,
+            "duration": 5.624,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "non24_drift"
+          },
+          {
+            "id": "L16b",
+            "t0": 267.856,
+            "duration": 5.624,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "non24_drift"
+          },
+          {
+            "id": "L16c",
+            "t0": 273.481,
+            "duration": 5.624,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "non24_drift"
+          }
+        ],
+        "labels": [
+          {
+            "text": "NON-24",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": ">50% BLIND",
+            "t": 7.969,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L17",
+        "t0": 279.105,
+        "duration": 13.007,
+        "world": "living_room_night",
+        "painter": "painter_room_screen",
+        "hero": "blue_screen",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L17a",
+            "t0": 279.105,
+            "duration": 6.504,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "blue_screen"
+          },
+          {
+            "id": "L17b",
+            "t0": 285.609,
+            "duration": 6.503,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "blue_screen"
+          }
+        ],
+        "labels": [
+          {
+            "text": "NIGHT LIGHT",
+            "t": 6.814,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L18",
+        "t0": 292.112,
+        "duration": 22.345,
+        "world": "research_lab",
+        "painter": "painter_lab_melatonin",
+        "hero": "melatonin_meter",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L18a",
+            "t0": 292.112,
+            "duration": 7.448,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "melatonin_meter"
+          },
+          {
+            "id": "L18b",
+            "t0": 299.56,
+            "duration": 7.448,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "melatonin_meter"
+          },
+          {
+            "id": "L18c",
+            "t0": 307.009,
+            "duration": 7.448,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "melatonin_meter"
+          }
+        ],
+        "labels": [
+          {
+            "text": "2011",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "71% LESS",
+            "t": 13.125,
+            "slot": "left"
+          },
+          {
+            "text": "90 MIN LATE",
+            "t": 18.401,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L19",
+        "t0": 314.457,
+        "duration": 9.806,
+        "world": "living_room_night",
+        "painter": "painter_room_daylight",
+        "hero": "daylight_context",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L19a",
+            "t0": 314.457,
+            "duration": 4.903,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "daylight_context"
+          },
+          {
+            "id": "L19b",
+            "t0": 319.36,
+            "duration": 4.903,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "daylight_context"
+          }
+        ],
+        "labels": [
+          {
+            "text": "10,000 LUX",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "ROOM = DAY",
+            "t": 3.951,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L20",
+        "t0": 324.263,
+        "duration": 17.307,
+        "world": "city_commute",
+        "painter": "painter_city_social",
+        "hero": "social_jetlag",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L20a",
+            "t0": 324.263,
+            "duration": 5.769,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "social_jetlag"
+          },
+          {
+            "id": "L20b",
+            "t0": 330.032,
+            "duration": 5.769,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "social_jetlag"
+          },
+          {
+            "id": "L20c",
+            "t0": 335.801,
+            "duration": 5.769,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "social_jetlag"
+          }
+        ],
+        "labels": [
+          {
+            "text": "SOCIAL JET LAG",
+            "t": 12.534,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L21",
+        "t0": 341.57,
+        "duration": 10.021,
+        "world": "alarm_crowd",
+        "painter": "painter_city_alarms",
+        "hero": "alarm_crowd",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L21a",
+            "t0": 341.57,
+            "duration": 5.011,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "alarm_crowd"
+          },
+          {
+            "id": "L21b",
+            "t0": 346.581,
+            "duration": 5.01,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "alarm_crowd"
+          }
+        ],
+        "labels": [
+          {
+            "text": "WORK",
+            "t": 8.354,
+            "slot": "left"
+          },
+          {
+            "text": "ALARMS",
+            "t": 9.354,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L22",
+        "t0": 351.591,
+        "duration": 16.961,
+        "world": "city_data",
+        "painter": "painter_city_percent",
+        "hero": "alarm_percent",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L22a",
+            "t0": 351.591,
+            "duration": 5.654,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "alarm_percent"
+          },
+          {
+            "id": "L22b",
+            "t0": 357.245,
+            "duration": 5.654,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "alarm_percent"
+          },
+          {
+            "id": "L22c",
+            "t0": 362.898,
+            "duration": 5.654,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "alarm_percent"
+          }
+        ],
+        "labels": [
+          {
+            "text": "80%",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "65,000 PEOPLE",
+            "t": 1.0,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L23",
+        "t0": 368.552,
+        "duration": 19.879,
+        "world": "who_lab",
+        "painter": "painter_lab_warning",
+        "hero": "shift_warning",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L23a",
+            "t0": 368.552,
+            "duration": 6.626,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "shift_warning"
+          },
+          {
+            "id": "L23b",
+            "t0": 375.178,
+            "duration": 6.626,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "shift_warning"
+          },
+          {
+            "id": "L23c",
+            "t0": 381.805,
+            "duration": 6.626,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "shift_warning"
+          }
+        ],
+        "labels": [
+          {
+            "text": "2020",
+            "t": 2.655,
+            "slot": "left"
+          },
+          {
+            "text": "GROUP 2A",
+            "t": 15.025,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L24",
+        "t0": 388.431,
+        "duration": 16.167,
+        "world": "who_lab",
+        "painter": "painter_lab_caution",
+        "hero": "evidence_caution",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L24a",
+            "t0": 388.431,
+            "duration": 5.389,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "evidence_caution"
+          },
+          {
+            "id": "L24b",
+            "t0": 393.82,
+            "duration": 5.389,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "evidence_caution"
+          },
+          {
+            "id": "L24c",
+            "t0": 399.209,
+            "duration": 5.389,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "evidence_caution"
+          }
+        ],
+        "labels": [
+          {
+            "text": "NOT CERTAIN",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "STUBBORN CURIOSITY",
+            "t": 14.213,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L25",
+        "t0": 404.598,
+        "duration": 21.647,
+        "world": "texas_cave",
+        "painter": "painter_texas_nasa",
+        "hero": "nasa_monitor",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L25a",
+            "t0": 404.598,
+            "duration": 7.216,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "nasa_monitor"
+          },
+          {
+            "id": "L25b",
+            "t0": 411.814,
+            "duration": 7.216,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "nasa_monitor"
+          },
+          {
+            "id": "L25c",
+            "t0": 419.029,
+            "duration": 7.216,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "nasa_monitor"
+          }
+        ],
+        "labels": [
+          {
+            "text": "1972",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "205 DAYS",
+            "t": 1.0,
+            "slot": "left"
+          },
+          {
+            "text": "36-HOUR DAY",
+            "t": 14.001,
+            "slot": "left"
+          }
+        ],
+        "rehook": "OPEN_LOOP_4",
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L26",
+        "t0": 426.245,
+        "duration": 16.065,
+        "world": "molecular_gears",
+        "painter": "painter_molecular_nobel",
+        "hero": "nobel_medal",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L26a",
+            "t0": 426.245,
+            "duration": 5.355,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "nobel_medal"
+          },
+          {
+            "id": "L26b",
+            "t0": 431.6,
+            "duration": 5.355,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "nobel_medal"
+          },
+          {
+            "id": "L26c",
+            "t0": 436.955,
+            "duration": 5.355,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "nobel_medal"
+          }
+        ],
+        "labels": [
+          {
+            "text": "NOBEL 2017",
+            "t": 4.913,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L27",
+        "t0": 442.31,
+        "duration": 20.687,
+        "world": "molecular_gears",
+        "painter": "painter_molecular_feedback",
+        "hero": "per_tim_feedback",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L27a",
+            "t0": 442.31,
+            "duration": 6.896,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "per_tim_feedback"
+          },
+          {
+            "id": "L27b",
+            "t0": 449.206,
+            "duration": 6.896,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "per_tim_feedback"
+          },
+          {
+            "id": "L27c",
+            "t0": 456.101,
+            "duration": 6.896,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "per_tim_feedback"
+          }
+        ],
+        "labels": [
+          {
+            "text": "PER",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "TIM",
+            "t": 1.0,
+            "slot": "left"
+          },
+          {
+            "text": "DBT",
+            "t": 2.0,
+            "slot": "left"
+          },
+          {
+            "text": "BILLIONS",
+            "t": 17.107,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L28",
+        "t0": 462.997,
+        "duration": 18.131,
+        "world": "cave_resolution",
+        "painter": "painter_cave_natural",
+        "hero": "natural_clock",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L28a",
+            "t0": 462.997,
+            "duration": 6.044,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "natural_clock"
+          },
+          {
+            "id": "L28b",
+            "t0": 469.041,
+            "duration": 6.044,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "natural_clock"
+          },
+          {
+            "id": "L28c",
+            "t0": 475.084,
+            "duration": 6.044,
+            "focus": "detail",
+            "composition": "split",
+            "camera": {
+              "zoom": 1.16,
+              "pan": -0.06
+            },
+            "microbeats": [
+              "shift",
+              "glow"
+            ],
+            "hero": "natural_clock"
+          }
+        ],
+        "labels": [
+          {
+            "text": "24 HOURS +",
+            "t": 6.734,
+            "slot": "left"
+          },
+          {
+            "text": "11 MIN/DAY",
+            "t": 14.75,
+            "slot": "left"
+          }
+        ],
+        "rehook": "CLOSE_LOOP_1_4",
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L29",
+        "t0": 481.128,
+        "duration": 13.681,
+        "world": "cave_calendar",
+        "painter": "painter_cave_align",
+        "hero": "calendar_align",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L29a",
+            "t0": 481.128,
+            "duration": 6.841,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "calendar_align"
+          },
+          {
+            "id": "L29b",
+            "t0": 487.969,
+            "duration": 6.841,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "calendar_align"
+          }
+        ],
+        "labels": [
+          {
+            "text": "CALENDARS DIVERGE",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "NEEDS SUN",
+            "t": 11.201,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L30",
+        "t0": 494.809,
+        "duration": 12.319,
+        "world": "sunrise_field",
+        "painter": "painter_field_signal",
+        "hero": "morning_signal",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L30a",
+            "t0": 494.809,
+            "duration": 6.159,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "morning_signal"
+          },
+          {
+            "id": "L30b",
+            "t0": 500.969,
+            "duration": 6.159,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "morning_signal"
+          }
+        ],
+        "labels": [
+          {
+            "text": "MORNING LIGHT",
+            "t": 3.524,
+            "slot": "left"
+          },
+          {
+            "text": "DAILY RESET",
+            "t": 8.347,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L31",
+        "t0": 507.128,
+        "duration": 12.143,
+        "world": "sunrise_field",
+        "painter": "painter_field_person",
+        "hero": "person_outside",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L31a",
+            "t0": 507.128,
+            "duration": 6.071,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "person_outside"
+          },
+          {
+            "id": "L31b",
+            "t0": 513.199,
+            "duration": 6.072,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "person_outside"
+          }
+        ],
+        "labels": [
+          {
+            "text": "GET OUTSIDE",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "DIM SCREENS",
+            "t": 7.327,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L32",
+        "t0": 519.271,
+        "duration": 14.401,
+        "world": "cave_resolution",
+        "painter": "painter_cave_honest",
+        "hero": "honest_clock",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L32a",
+            "t0": 519.271,
+            "duration": 7.201,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "honest_clock"
+          },
+          {
+            "id": "L32b",
+            "t0": 526.471,
+            "duration": 7.201,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "honest_clock"
+          }
+        ],
+        "labels": [
+          {
+            "text": "NOT BROKEN",
+            "t": 3.484,
+            "slot": "left"
+          },
+          {
+            "text": "JUST HONEST",
+            "t": 6.096,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L33",
+        "t0": 533.672,
+        "duration": 10.147,
+        "world": "sunrise_field",
+        "painter": "painter_field_truth",
+        "hero": "truth_all_along",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L33a",
+            "t0": 533.672,
+            "duration": 5.073,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "truth_all_along"
+          },
+          {
+            "id": "L33b",
+            "t0": 538.745,
+            "duration": 5.073,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "truth_all_along"
+          }
+        ],
+        "labels": [
+          {
+            "text": "TRUTH ALL ALONG",
+            "t": 4.005,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L34",
+        "t0": 543.819,
+        "duration": 8.789,
+        "world": "cosmos_question",
+        "painter": "painter_cosmos_question",
+        "hero": "loop_question",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L34a",
+            "t0": 543.819,
+            "duration": 4.394,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "loop_question"
+          },
+          {
+            "id": "L34b",
+            "t0": 548.213,
+            "duration": 4.394,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "loop_question"
+          }
+        ],
+        "labels": [
+          {
+            "text": "HOW MANY DAYS?",
+            "t": 0.0,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L35",
+        "t0": 552.608,
+        "duration": 8.827,
+        "world": "texas_cave",
+        "painter": "painter_texas_fullstory",
+        "hero": "full_story_badge",
+        "kind": "illustrated_scene",
+        "coverage": "image_led",
+        "shots": [
+          {
+            "id": "L35a",
+            "t0": 552.608,
+            "duration": 4.413,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "full_story_badge"
+          },
+          {
+            "id": "L35b",
+            "t0": 557.021,
+            "duration": 4.413,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "full_story_badge"
+          }
+        ],
+        "labels": [
+          {
+            "text": "FULL STORY",
+            "t": 0.0,
+            "slot": "left"
+          },
+          {
+            "text": "10-MIN VIDEO",
+            "t": 1.0,
+            "slot": "left"
+          }
+        ],
+        "rehook": null,
+        "loop_return": false,
+        "end_badge": false
+      },
+      {
+        "id": "L36",
+        "t0": 561.435,
+        "duration": 14.565,
+        "world": "endcard_cosmos",
+        "painter": "painter_cosmos_endcard",
+        "hero": "lessplained_endcard",
+        "kind": "text_dominant",
+        "coverage": "text_led",
+        "shots": [
+          {
+            "id": "L36a",
+            "t0": 561.435,
+            "duration": 7.283,
+            "focus": "wide",
+            "composition": "wide",
+            "camera": {
+              "zoom": 1.0,
+              "pan": 0.0
+            },
+            "microbeats": [
+              "breathe",
+              "drift"
+            ],
+            "hero": "lessplained_endcard"
+          },
+          {
+            "id": "L36b",
+            "t0": 568.717,
+            "duration": 7.283,
+            "focus": "macro",
+            "composition": "macro",
+            "camera": {
+              "zoom": 1.28,
+              "pan": 0.08
+            },
+            "microbeats": [
+              "reveal",
+              "pulse"
+            ],
+            "hero": "lessplained_endcard"
+          }
+        ],
+        "labels": [
+          {
+            "text": "@Lessplained",
+            "t": 0.4,
+            "slot": "left"
+          },
+          {
+            "text": "WHAT IF?",
+            "t": 4.0,
+            "slot": "left"
+          }
+        ],
+        "rehook": "MUSICAL_ENDCARD",
+        "loop_return": false,
+        "end_badge": false
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "short_1",
+      "title": "He Lived 63 Days in a Cave and Lost 25 Days",
+      "aspect": "9:16",
+      "fps": 24,
+      "preview": [
+        540,
+        960
+      ],
+      "prod": [
+        1080,
+        1920
+      ],
+      "duration_s": 55.279229,
+      "scenes": [
+        {
+          "id": "S1_01",
+          "t0": 0.0,
+          "duration": 6.91,
+          "world": "glacier_cavern",
+          "painter": "painter_S1_01",
+          "hero": "explorer_lantern",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_01a",
+              "t0": 0.0,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "explorer_lantern"
+            },
+            {
+              "id": "S1_01b",
+              "t0": 3.455,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "explorer_lantern"
+            }
+          ],
+          "labels": [
+            {
+              "text": "AUG 20",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_02",
+          "t0": 6.91,
+          "duration": 6.91,
+          "world": "glacier_watch",
+          "painter": "painter_S1_02",
+          "hero": "frozen_watch",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_02a",
+              "t0": 6.91,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "frozen_watch"
+            },
+            {
+              "id": "S1_02b",
+              "t0": 10.365,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "frozen_watch"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NO CLOCK",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_03",
+          "t0": 13.82,
+          "duration": 6.91,
+          "world": "cave_interior",
+          "painter": "painter_S1_03",
+          "hero": "calendar_rift",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_03a",
+              "t0": 13.82,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "calendar_rift"
+            },
+            {
+              "id": "S1_03b",
+              "t0": 17.275,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "calendar_rift"
+            }
+          ],
+          "labels": [
+            {
+              "text": "SEP 14",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_04",
+          "t0": 20.73,
+          "duration": 6.91,
+          "world": "cave_darkness",
+          "painter": "painter_S1_04",
+          "hero": "cave_isolation",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_04a",
+              "t0": 20.73,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "cave_isolation"
+            },
+            {
+              "id": "S1_04b",
+              "t0": 24.185,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "cave_isolation"
+            }
+          ],
+          "labels": [
+            {
+              "text": "63 DAYS",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_05",
+          "t0": 27.64,
+          "duration": 6.91,
+          "world": "cosmos_dial",
+          "painter": "painter_S1_05",
+          "hero": "counting_hands",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_05a",
+              "t0": 27.64,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "counting_hands"
+            },
+            {
+              "id": "S1_05b",
+              "t0": 31.095,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "counting_hands"
+            }
+          ],
+          "labels": [
+            {
+              "text": "25 DAYS GONE",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_06",
+          "t0": 34.55,
+          "duration": 6.91,
+          "world": "cosmos_drift",
+          "painter": "painter_S1_06",
+          "hero": "dial_drift",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_06a",
+              "t0": 34.55,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "dial_drift"
+            },
+            {
+              "id": "S1_06b",
+              "t0": 38.004,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "dial_drift"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NOT 24 HOURS",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_07",
+          "t0": 41.459,
+          "duration": 6.91,
+          "world": "sunrise_field",
+          "painter": "painter_S1_07",
+          "hero": "sunrise_field",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_07a",
+              "t0": 41.459,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "sunrise_field"
+            },
+            {
+              "id": "S1_07b",
+              "t0": 44.914,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "sunrise_field"
+            }
+          ],
+          "labels": [
+            {
+              "text": "IT DRIFTS",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S1_08",
+          "t0": 48.369,
+          "duration": 6.91,
+          "world": "glacier_cavern",
+          "painter": "painter_S1_08",
+          "hero": "explorer_lantern",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S1_08a",
+              "t0": 48.369,
+              "duration": 3.455,
+              "focus": "wide",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.04
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "explorer_lantern"
+            },
+            {
+              "id": "S1_08b",
+              "t0": 51.824,
+              "duration": 3.455,
+              "focus": "macro",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "explorer_lantern"
+            }
+          ],
+          "labels": [
+            {
+              "text": "FULL STORY",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": true,
+          "end_badge": true,
+          "loop_source": "S1_01"
+        }
+      ]
+    },
+    {
+      "id": "short_2",
+      "title": "The Hidden Sensor in Your Eyes That Resets Sleep",
+      "aspect": "9:16",
+      "fps": 24,
+      "preview": [
+        540,
+        960
+      ],
+      "prod": [
+        1080,
+        1920
+      ],
+      "duration_s": 56.431042,
+      "scenes": [
+        {
+          "id": "S2_01",
+          "t0": 0.0,
+          "duration": 7.054,
+          "world": "macro_eye",
+          "painter": "painter_S2_01",
+          "hero": "eye_cutaway",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_01a",
+              "t0": 0.0,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "eye_cutaway"
+            },
+            {
+              "id": "S2_01b",
+              "t0": 3.527,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "eye_cutaway"
+            }
+          ],
+          "labels": [
+            {
+              "text": "HIDDEN SENSOR",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_02",
+          "t0": 7.054,
+          "duration": 7.054,
+          "world": "eye_retina",
+          "painter": "painter_S2_02",
+          "hero": "melanopsin_cells",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_02a",
+              "t0": 7.054,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "melanopsin_cells"
+            },
+            {
+              "id": "S2_02b",
+              "t0": 10.581,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "melanopsin_cells"
+            }
+          ],
+          "labels": [
+            {
+              "text": "MELANOPSIN",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_03",
+          "t0": 14.108,
+          "duration": 7.054,
+          "world": "neural_path",
+          "painter": "painter_S2_03",
+          "hero": "private_channel",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_03a",
+              "t0": 14.108,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "private_channel"
+            },
+            {
+              "id": "S2_03b",
+              "t0": 17.635,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "private_channel"
+            }
+          ],
+          "labels": [
+            {
+              "text": "480 NM BLUE",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_04",
+          "t0": 21.162,
+          "duration": 7.054,
+          "world": "scn_cluster",
+          "painter": "painter_S2_04",
+          "hero": "scn_cluster",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_04a",
+              "t0": 21.162,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "scn_cluster"
+            },
+            {
+              "id": "S2_04b",
+              "t0": 24.689,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "scn_cluster"
+            }
+          ],
+          "labels": [
+            {
+              "text": "PRIVATE CHANNEL",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_05",
+          "t0": 28.216,
+          "duration": 7.054,
+          "world": "blind_darkness",
+          "painter": "painter_S2_05",
+          "hero": "non24_drift",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_05a",
+              "t0": 28.216,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "non24_drift"
+            },
+            {
+              "id": "S2_05b",
+              "t0": 31.742,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "non24_drift"
+            }
+          ],
+          "labels": [
+            {
+              "text": "MASTER CLOCK",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_06",
+          "t0": 35.269,
+          "duration": 7.054,
+          "world": "living_room_night",
+          "painter": "painter_S2_06",
+          "hero": "blue_screen",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_06a",
+              "t0": 35.269,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "blue_screen"
+            },
+            {
+              "id": "S2_06b",
+              "t0": 38.796,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "blue_screen"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NEVER LOCKS",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_07",
+          "t0": 42.323,
+          "duration": 7.054,
+          "world": "sunrise_field",
+          "painter": "painter_S2_07",
+          "hero": "morning_signal",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_07a",
+              "t0": 42.323,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "morning_signal"
+            },
+            {
+              "id": "S2_07b",
+              "t0": 45.85,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "morning_signal"
+            }
+          ],
+          "labels": [
+            {
+              "text": "LIGHT RESET",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S2_08",
+          "t0": 49.377,
+          "duration": 7.054,
+          "world": "macro_eye",
+          "painter": "painter_S2_08",
+          "hero": "eye_cutaway",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S2_08a",
+              "t0": 49.377,
+              "duration": 3.527,
+              "focus": "wide",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.04
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "eye_cutaway"
+            },
+            {
+              "id": "S2_08b",
+              "t0": 52.904,
+              "duration": 3.527,
+              "focus": "macro",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "eye_cutaway"
+            }
+          ],
+          "labels": [
+            {
+              "text": "FULL STORY",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": true,
+          "end_badge": true,
+          "loop_source": "S2_01"
+        }
+      ]
+    },
+    {
+      "id": "short_3",
+      "title": "Living on a 36-Hour Day Broke His Mind",
+      "aspect": "9:16",
+      "fps": 24,
+      "preview": [
+        540,
+        960
+      ],
+      "prod": [
+        1080,
+        1920
+      ],
+      "duration_s": 55.813313,
+      "scenes": [
+        {
+          "id": "S3_01",
+          "t0": 0.0,
+          "duration": 6.977,
+          "world": "texas_cave",
+          "painter": "painter_S3_01",
+          "hero": "nasa_monitor",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_01a",
+              "t0": 0.0,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "nasa_monitor"
+            },
+            {
+              "id": "S3_01b",
+              "t0": 3.488,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "nasa_monitor"
+            }
+          ],
+          "labels": [
+            {
+              "text": "25 DAYS MISSING",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_02",
+          "t0": 6.977,
+          "duration": 6.977,
+          "world": "cosmic_hourglass",
+          "painter": "painter_S3_02",
+          "hero": "36_hour_day",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_02a",
+              "t0": 6.977,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "36_hour_day"
+            },
+            {
+              "id": "S3_02b",
+              "t0": 10.465,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "36_hour_day"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NASA WATCHING",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_03",
+          "t0": 13.953,
+          "duration": 6.977,
+          "world": "cave_interior",
+          "painter": "painter_S3_03",
+          "hero": "calendar_rift",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_03a",
+              "t0": 13.953,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "calendar_rift"
+            },
+            {
+              "id": "S3_03b",
+              "t0": 17.442,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "calendar_rift"
+            }
+          ],
+          "labels": [
+            {
+              "text": "63 DAYS",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_04",
+          "t0": 20.93,
+          "duration": 6.977,
+          "world": "cave_darkness",
+          "painter": "painter_S3_04",
+          "hero": "cave_isolation",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_04a",
+              "t0": 20.93,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "cave_isolation"
+            },
+            {
+              "id": "S3_04b",
+              "t0": 24.418,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "cave_isolation"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NO CLOCK",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_05",
+          "t0": 27.907,
+          "duration": 6.977,
+          "world": "molecular_gears",
+          "painter": "painter_S3_05",
+          "hero": "per_tim_feedback",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_05a",
+              "t0": 27.907,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "per_tim_feedback"
+            },
+            {
+              "id": "S3_05b",
+              "t0": 31.395,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "per_tim_feedback"
+            }
+          ],
+          "labels": [
+            {
+              "text": "36-HOUR DAY",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_06",
+          "t0": 34.883,
+          "duration": 6.977,
+          "world": "nobel_medal",
+          "painter": "painter_S3_06",
+          "hero": "nobel_medal",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_06a",
+              "t0": 34.883,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "nobel_medal"
+            },
+            {
+              "id": "S3_06b",
+              "t0": 38.372,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "nobel_medal"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NOBEL 2017",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_07",
+          "t0": 41.86,
+          "duration": 6.977,
+          "world": "sunrise_field",
+          "painter": "painter_S3_07",
+          "hero": "morning_signal",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_07a",
+              "t0": 41.86,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "morning_signal"
+            },
+            {
+              "id": "S3_07b",
+              "t0": 45.348,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.08
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "morning_signal"
+            }
+          ],
+          "labels": [
+            {
+              "text": "NEW DAY",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": false,
+          "end_badge": false
+        },
+        {
+          "id": "S3_08",
+          "t0": 48.837,
+          "duration": 6.977,
+          "world": "texas_cave",
+          "painter": "painter_S3_08",
+          "hero": "nasa_monitor",
+          "kind": "illustrated_scene",
+          "coverage": "image_led",
+          "shots": [
+            {
+              "id": "S3_08a",
+              "t0": 48.837,
+              "duration": 3.488,
+              "focus": "wide",
+              "composition": "macro",
+              "camera": {
+                "zoom": 1.28,
+                "pan": 0.04
+              },
+              "microbeats": [
+                "breathe",
+                "drift"
+              ],
+              "hero": "nasa_monitor"
+            },
+            {
+              "id": "S3_08b",
+              "t0": 52.325,
+              "duration": 3.488,
+              "focus": "macro",
+              "composition": "wide",
+              "camera": {
+                "zoom": 1.0,
+                "pan": 0.0
+              },
+              "microbeats": [
+                "reveal",
+                "pulse"
+              ],
+              "hero": "nasa_monitor"
+            }
+          ],
+          "labels": [
+            {
+              "text": "FULL STORY",
+              "t": 0.35,
+              "slot": "left"
+            }
+          ],
+          "rehook": null,
+          "loop_return": true,
+          "end_badge": true,
+          "loop_source": "S3_01"
+        }
+      ]
+    }
+  ]
+}

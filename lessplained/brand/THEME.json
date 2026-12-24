@@ -1,0 +1,35 @@
+{
+  "channelName": "Lessplained",
+  "handle": "@Lessplained",
+  "channelUrl": "https://www.youtube.com/@Lessplained",
+  "logoFile": "brand/logo.png",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "targetDurationSec": 60
+  },
+  "palette": {
+    "bgPrimary": "#070B14",
+    "bgSecondary": "#0F172A",
+    "accentPrimary": "#38BDF8",
+    "accentSecondary": "#A855F7",
+    "accentWarm": "#F59E0B",
+    "accentSuccess": "#10B981",
+    "textPrimary": "#F8FAFC",
+    "textMuted": "#94A3B8",
+    "cardBg": "rgba(15, 23, 42, 0.78)",
+    "cardBorder": "rgba(56, 189, 248, 0.34)"
+  },
+  "midrollCta": {
+    "startSec": 28.0,
+    "durationSec": 4.5,
+    "text": "Follow & Subscribe",
+    "subtext": "@Lessplained"
+  },
+  "audio": {
+    "bgmVolume": 0.14,
+    "sfxVolume": 0.45,
+    "voiceVolume": 1.0
+  }
+}
