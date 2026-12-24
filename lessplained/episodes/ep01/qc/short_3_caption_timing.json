@@ -1,0 +1,241 @@
+{
+  "key": "short_3",
+  "path": "lessplained/episodes/ep01/audio/voice/short_3_voice_48k.wav",
+  "sample_rate": 48000,
+  "duration_s": 55.813313,
+  "cue_count": 24,
+  "source_sha256": "c79ee7d0a21c808be46c84543356cfd58f2e0babcf2e4d434e31fce651651dd8",
+  "synthesis_sha256": "6bb240a51ca469bf82ced11c2bd230aa7da6c5e4ee54edc477272fe1269ae8d8",
+  "synthesis_parameters": {
+    "voice": "am_michael",
+    "speed": 0.98,
+    "language": "en-us",
+    "trim": true,
+    "sentence_pause": 0.0,
+    "clause_pause": 0.0,
+    "inter_cue_pause": 0.08,
+    "output_sample_rate": 48000
+  },
+  "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+  "cue_level_audio_aligned": true,
+  "word_level_aligned": false,
+  "whisper_aligned": false,
+  "cues": [
+    {
+      "index": 1,
+      "spoken": "On September fourteenth, nineteen sixty-two, a phone call from a cave exposed twenty-five missing days.",
+      "display": "On September fourteenth, 1962, a phone call from a cave exposed 25 missing days.",
+      "start": 0.0,
+      "end": 7.176542,
+      "gap_before": 0.0,
+      "pause_after": 0.0
+    },
+    {
+      "index": 2,
+      "spoken": "It never happened outside.",
+      "display": "It never happened outside.",
+      "start": 7.256542,
+      "end": 8.886583,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 3,
+      "spoken": "Michel Siffre had been underground for sixty-three days.",
+      "display": "Michel Siffre had been underground for 63 days.",
+      "start": 8.966583,
+      "end": 12.446667,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 4,
+      "spoken": "No sun.",
+      "display": "No sun.",
+      "start": 12.526667,
+      "end": 13.315,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 5,
+      "spoken": "No clock.",
+      "display": "No clock.",
+      "start": 13.395,
+      "end": 14.323688,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 6,
+      "spoken": "When the team called, he swore it was still August twentieth.",
+      "display": "When the team called, he swore it was still August twentieth.",
+      "start": 14.403688,
+      "end": 17.856,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 7,
+      "spoken": "He lost an entire month.",
+      "display": "He lost an entire month.",
+      "start": 17.936,
+      "end": 19.605271,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 8,
+      "spoken": "And he was healthy.",
+      "display": "And he was healthy.",
+      "start": 19.685271,
+      "end": 20.783083,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 9,
+      "spoken": "But the cave was not done.",
+      "display": "But the cave was not done.",
+      "start": 20.863083,
+      "end": 22.511896,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 10,
+      "spoken": "In nineteen seventy-two, Siffre went back.",
+      "display": "In 1972, Siffre went back.",
+      "start": 22.591896,
+      "end": 25.299583,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 11,
+      "spoken": "Midnight Cave, Texas.",
+      "display": "Midnight Cave, Texas.",
+      "start": 25.379583,
+      "end": 26.874,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 12,
+      "spoken": "Two hundred and five days.",
+      "display": "205 days.",
+      "start": 26.954,
+      "end": 28.617854,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 13,
+      "spoken": "NASA was watching.",
+      "display": "NASA was watching.",
+      "start": 28.697854,
+      "end": 29.964354,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 14,
+      "spoken": "His days stretched.",
+      "display": "His days stretched.",
+      "start": 30.044354,
+      "end": 31.206125,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 15,
+      "spoken": "Not twenty-four hours.",
+      "display": "Not 24 hours.",
+      "start": 31.286125,
+      "end": 32.789313,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 16,
+      "spoken": "Thirty-six.",
+      "display": "Thirty-six.",
+      "start": 32.869312,
+      "end": 33.809042,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 17,
+      "spoken": "He was living on a thirty-six-hour day.",
+      "display": "He was living on a thirty-six-hour day.",
+      "start": 33.889042,
+      "end": 36.122646,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 18,
+      "spoken": "His mind built a new day.",
+      "display": "His mind built a new day.",
+      "start": 36.202646,
+      "end": 37.928042,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 19,
+      "spoken": "Without sunlight, your brain does not just drift.",
+      "display": "Without sunlight, your brain does not just drift.",
+      "start": 38.008042,
+      "end": 40.990708,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 20,
+      "spoken": "It reinvents.",
+      "display": "It reinvents.",
+      "start": 41.070708,
+      "end": 42.105438,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 21,
+      "spoken": "In twenty seventeen, Hall, Rosbash, and Young won the Nobel Prize for the cellular clock.",
+      "display": "In 2017, Hall, Rosbash, and Young won the Nobel Prize for the cellular clock.",
+      "start": 42.185437,
+      "end": 48.242271,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 22,
+      "spoken": "You do not have one clock.",
+      "display": "You do not have one clock.",
+      "start": 48.322271,
+      "end": 49.903479,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 23,
+      "spoken": "You have billions.",
+      "display": "You have billions.",
+      "start": 49.983479,
+      "end": 51.115271,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 24,
+      "spoken": "So if the cave could stretch a day like that, let us rewind to the moment when",
+      "display": "So if the cave could stretch a day like that, let us rewind to the moment when",
+      "start": 51.195271,
+      "end": 55.813313,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    }
+  ]
+}

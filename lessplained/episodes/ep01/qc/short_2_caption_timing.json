@@ -1,0 +1,196 @@
+{
+  "key": "short_2",
+  "path": "lessplained/episodes/ep01/audio/voice/short_2_voice_48k.wav",
+  "sample_rate": 48000,
+  "duration_s": 56.431042,
+  "cue_count": 19,
+  "source_sha256": "5f35dd394e6b03eda317878508fe93100f43356a8a41b7c59658a5d5cf65090d",
+  "synthesis_sha256": "6bb240a51ca469bf82ced11c2bd230aa7da6c5e4ee54edc477272fe1269ae8d8",
+  "synthesis_parameters": {
+    "voice": "am_michael",
+    "speed": 0.98,
+    "language": "en-us",
+    "trim": true,
+    "sentence_pause": 0.0,
+    "clause_pause": 0.0,
+    "inter_cue_pause": 0.08,
+    "output_sample_rate": 48000
+  },
+  "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+  "cue_level_audio_aligned": true,
+  "word_level_aligned": false,
+  "whisper_aligned": false,
+  "cues": [
+    {
+      "index": 1,
+      "spoken": "Your eyes carry light sensors that cannot see a single image.",
+      "display": "Your eyes carry light sensors that cannot see a single image.",
+      "start": 0.0,
+      "end": 3.874375,
+      "gap_before": 0.0,
+      "pause_after": 0.0
+    },
+    {
+      "index": 2,
+      "spoken": "Yet without them your brain loses track of day and night.",
+      "display": "Yet without them your brain loses track of day and night.",
+      "start": 3.954375,
+      "end": 7.480583,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 3,
+      "spoken": "They are called ipRGCs.",
+      "display": "They are called ipRGCs.",
+      "start": 7.560583,
+      "end": 9.674979,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 4,
+      "spoken": "They contain melanopsin, tuned to blue light around four hundred and eighty nanometres.",
+      "display": "They contain melanopsin, tuned to blue light around 480 nm.",
+      "start": 9.754979,
+      "end": 15.356896,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 5,
+      "spoken": "They do not help you see.",
+      "display": "They do not help you see.",
+      "start": 15.436896,
+      "end": 16.852146,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 6,
+      "spoken": "They only measure brightness.",
+      "display": "They only measure brightness.",
+      "start": 16.932146,
+      "end": 18.587542,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 7,
+      "spoken": "When blue light hits them, they fire a direct line to your brain.",
+      "display": "When blue light hits them, they fire a direct line to your brain.",
+      "start": 18.667542,
+      "end": 22.692917,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 8,
+      "spoken": "A private channel.",
+      "display": "A private channel.",
+      "start": 22.772917,
+      "end": 23.936958,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 9,
+      "spoken": "That master clock is the suprachiasmatic nucleus, the SCN.",
+      "display": "That master clock is the suprachiasmatic nucleus, the SCN.",
+      "start": 24.016958,
+      "end": 28.33475,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 10,
+      "spoken": "Ten thousand neurons above the optic chiasm.",
+      "display": "Ten thousand neurons above the optic chiasm.",
+      "start": 28.41475,
+      "end": 31.374625,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 11,
+      "spoken": "Now think about the blind.",
+      "display": "Now think about the blind.",
+      "start": 31.454625,
+      "end": 32.944458,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 12,
+      "spoken": "If those cells fail, the brain never gets the reset.",
+      "display": "If those cells fail, the brain never gets the reset.",
+      "start": 33.024458,
+      "end": 36.412854,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 13,
+      "spoken": "More than half of totally blind people develop Non-Twenty-Four-Hour Sleep-Wake Disorder.",
+      "display": "More than half of totally blind people develop Non-Twenty-Four-Hour Sleep-Wake Disorder.",
+      "start": 36.492854,
+      "end": 42.196729,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 14,
+      "spoken": "So the clock is real.",
+      "display": "So the clock is real.",
+      "start": 42.276729,
+      "end": 43.671417,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 15,
+      "spoken": "It is fragile.",
+      "display": "It is fragile.",
+      "start": 43.751417,
+      "end": 44.814292,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 16,
+      "spoken": "And it is light-driven.",
+      "display": "And it is light-driven.",
+      "start": 44.894292,
+      "end": 46.270708,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 17,
+      "spoken": "Which means your screens are not neutral.",
+      "display": "Which means your screens are not neutral.",
+      "start": 46.350708,
+      "end": 48.637188,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 18,
+      "spoken": "A blue screen at night is a biological signal.",
+      "display": "A blue screen at night is a biological signal.",
+      "start": 48.717188,
+      "end": 52.027979,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 19,
+      "spoken": "So when the light returns, remember the hidden signal: the secret is that",
+      "display": "So when the light returns, remember the hidden signal: the secret is that",
+      "start": 52.107979,
+      "end": 56.431042,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    }
+  ]
+}

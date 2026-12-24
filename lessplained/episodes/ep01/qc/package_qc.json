@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "zip": "/home/user/Quality_Episodes/lessplained/episodes/ep01/final_package.zip",
+  "zip_bytes": 261789721,
+  "zip_sha256": "54b93e4dd92fe2fc8d1bcb1f47f608d462229c92ef042d160005a3291a73b043",
+  "file_count": 231,
+  "missing_required": [],
+  "forbidden_entries": [],
+  "zip_crc_error": null,
+  "note": "ZIP integrity/pass does not imply publication readiness; see AUDIT.md."
+}

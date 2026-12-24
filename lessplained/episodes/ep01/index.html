@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lessplained Ep01 — Preview & Delivery</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --panel:#141e38; --text:#f8fafc; --muted:#b8c4d9; --gold:#ffd349; --cyan:#38bdf8; --red:#ff8a8a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
+  main { max-width:1180px; margin:auto; padding:28px; }
+  h1,h2 { line-height:1.15; } h1 { color:var(--gold); }
+  .status { border:2px solid var(--red); background:#321c2a; padding:16px; border-radius:12px; margin:18px 0; }
+  .panel { background:var(--panel); border:1px solid #31415f; border-radius:12px; padding:18px; margin:18px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+  video { width:100%; max-height:70vh; background:#000; border-radius:8px; }
+  img { max-width:100%; height:auto; border-radius:8px; }
+  .thumb { display:block; margin:10px 0; }
+  a { color:var(--cyan); }
+  .button { display:inline-block; background:var(--gold); color:#111; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:700; }
+  code { color:var(--gold); }
+  .muted { color:var(--muted); }
+  ul { padding-left:22px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>@Lessplained — Episode 01</h1>
+  <p><strong>Why Your Body Clock Isn't 24 Hours</strong></p>
+  <div class="status">
+    <strong>PARTIAL — NOT READY TO PUBLISH</strong><br>
+    Corrected narration, loop handoffs, and molecular-clock wording are regenerated and pass programmatic layout/media/content QC. The audit still records no full human real-time playback review, no full-length 1080p master, and pending logo-provenance confirmation.
+  </div>
+
+  <div class="panel">
+    <h2>Download</h2>
+    <a class="button" href="./final_package.zip">Download final_package.zip</a>
+    <p class="muted">261,789,721 bytes · 231 files · ZIP integrity and a fresh-extraction smoke render passed. The ZIP contains the offline render project, mastered FLAC audio and stems, thumbnails, SRTs, previews, research, and QC reports. It is not a published-video approval.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Long preview · 960×540 · 24fps · 09:36</h2>
+    <video controls preload="metadata" src="./previews/long_preview_960x540.mp4"></video>
+    <p class="muted">No burned-in subtitles; the separate Long SRT is in the package.</p>
+  </div>
+
+  <h2>Shorts previews · native 9:16 · 24fps</h2>
+  <div class="grid">
+    <div class="panel"><h3>Short 1</h3><video controls preload="metadata" src="./previews/short_1_preview_540x960.mp4"></video></div>
+    <div class="panel"><h3>Short 2</h3><video controls preload="metadata" src="./previews/short_2_preview_540x960.mp4"></video></div>
+    <div class="panel"><h3>Short 3</h3><video controls preload="metadata" src="./previews/short_3_preview_540x960.mp4"></video></div>
+  </div>
+
+  <div class="panel">
+    <h2>Thumbnails and covers</h2>
+    <div class="grid">
+      <div><h3>Long option 1</h3><img class="thumb" src="./thumbs/long_thumb_1_1280x720.jpg" alt="Long thumbnail option 1"></div>
+      <div><h3>Long option 2</h3><img class="thumb" src="./thumbs/long_thumb_2_1280x720.jpg" alt="Long thumbnail option 2"></div>
+      <div><h3>Long option 3</h3><img class="thumb" src="./thumbs/long_thumb_3_1280x720.jpg" alt="Long thumbnail option 3"></div>
+      <div><h3>Short 1 cover</h3><img class="thumb" src="./thumbs/short_1_cover_1080x1920.jpg" alt="Short 1 cover"></div>
+      <div><h3>Short 2 cover</h3><img class="thumb" src="./thumbs/short_2_cover_1080x1920.jpg" alt="Short 2 cover"></div>
+      <div><h3>Short 3 cover</h3><img class="thumb" src="./thumbs/short_3_cover_1080x1920.jpg" alt="Short 3 cover"></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Verified preview metrics</h2>
+    <ul>
+      <li>Long: 960×540, 24fps, 576.000s, H.264 <code>yuv420p</code>, 48kHz AAC.</li>
+      <li>Short 1: 540×960, 24fps, 55.292s; Short 2: 56.431s; Short 3: 55.833s.</li>
+      <li>All four previews: zero reported freeze events and zero black events in the programmatic QC run.</li>
+      <li>Masters: −14.6/−14.6/−14.6/−14.5 LUFS integrated (Long/S1/S2/S3) and −1.1 dBTP; isolated SFX stems peak at −26 dBFS.</li>
+      <li>1080p smoke test: 2.000s at 30fps for Long and all three Shorts; dimensions verified as 1920×1080 and 1080×1920.</li>
+    </ul>
+    <p class="muted">These are programmatic checks and sampled visual reviews, not a claim of full real-time human watching.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Cloud 1080p render</h2>
+    <p>Extract <code>final_package.zip</code>, install Node 22, FFmpeg, and Python, then run from the extracted top folder:</p>
+    <pre><code>npm ci
+python3 cloud_render.py --mode both --workers 4 --out-dir ./out --fps 30</code></pre>
+    <p class="muted">For a two-second test, add <code>--smoke-seconds 2</code>. See the included README and AUDIT before publishing.</p>
+  </div>
+</main>
+</body>
+</html>

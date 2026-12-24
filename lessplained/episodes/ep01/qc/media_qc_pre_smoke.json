@@ -1,0 +1,145 @@
+{
+  "status": "FAIL",
+  "failures": [
+    {
+      "code": "smoke_missing",
+      "message": "lessplained/episodes/ep01/render_project/smoke_out/long.mp4"
+    },
+    {
+      "code": "smoke_missing",
+      "message": "lessplained/episodes/ep01/render_project/smoke_out/short_1.mp4"
+    },
+    {
+      "code": "smoke_missing",
+      "message": "lessplained/episodes/ep01/render_project/smoke_out/short_2.mp4"
+    },
+    {
+      "code": "smoke_missing",
+      "message": "lessplained/episodes/ep01/render_project/smoke_out/short_3.mp4"
+    },
+    {
+      "code": "loop_frames_missing",
+      "message": "short_1"
+    },
+    {
+      "code": "loop_frames_missing",
+      "message": "short_2"
+    },
+    {
+      "code": "loop_frames_missing",
+      "message": "short_3"
+    }
+  ],
+  "videos": {
+    "long": {
+      "path": "lessplained/episodes/ep01/previews/long_preview_960x540.mp4",
+      "width": 960,
+      "height": 540,
+      "fps": 24.0,
+      "duration": 576.0,
+      "bytes": 70161507,
+      "freezedetect_events": 0,
+      "blackdetect_events": 0
+    },
+    "short_1": {
+      "path": "lessplained/episodes/ep01/previews/short_1_preview_540x960.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": 24.0,
+      "duration": 55.541667,
+      "bytes": 6678750,
+      "freezedetect_events": 0,
+      "blackdetect_events": 0
+    },
+    "short_2": {
+      "path": "lessplained/episodes/ep01/previews/short_2_preview_540x960.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": 24.0,
+      "duration": 56.740667,
+      "bytes": 6549139,
+      "freezedetect_events": 0,
+      "blackdetect_events": 0
+    },
+    "short_3": {
+      "path": "lessplained/episodes/ep01/previews/short_3_preview_540x960.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": 24.0,
+      "duration": 55.823333,
+      "bytes": 6431486,
+      "freezedetect_events": 0,
+      "blackdetect_events": 0
+    }
+  },
+  "audio": {
+    "long": {
+      "master": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/master/long_master_48k.wav",
+      "ebur128": {
+        "integrated": -14.5,
+        "true_peak": -1.1,
+        "lra": 2.5
+      },
+      "sfx_peak_dbfs": -21.999515337009644,
+      "sfx_to_voice_50ms_max_db": 8.72208301847471,
+      "voice_rms_dbfs": -24.109291422223613,
+      "tail_silence_s": 0.0191875
+    },
+    "short_1": {
+      "master": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/master/short_1_master_48k.wav",
+      "ebur128": {
+        "integrated": -14.5,
+        "true_peak": -1.1,
+        "lra": 1.5
+      },
+      "sfx_peak_dbfs": -21.999515337009644,
+      "sfx_to_voice_50ms_max_db": 2.170587663544948,
+      "voice_rms_dbfs": -23.999998934014826,
+      "tail_silence_s": 0.0
+    },
+    "short_2": {
+      "master": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/master/short_2_master_48k.wav",
+      "ebur128": {
+        "integrated": -14.6,
+        "true_peak": -1.1,
+        "lra": 2.3
+      },
+      "sfx_peak_dbfs": -21.999515337009644,
+      "sfx_to_voice_50ms_max_db": 5.401362309592584,
+      "voice_rms_dbfs": -24.000001455034198,
+      "tail_silence_s": 0.0
+    },
+    "short_3": {
+      "master": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/master/short_3_master_48k.wav",
+      "ebur128": {
+        "integrated": -14.5,
+        "true_peak": -1.1,
+        "lra": 1.6
+      },
+      "sfx_peak_dbfs": -21.999515337009644,
+      "sfx_to_voice_50ms_max_db": 8.038718580855273,
+      "voice_rms_dbfs": -24.000000845577432,
+      "tail_silence_s": 0.0
+    }
+  },
+  "srt": {
+    "long": {
+      "cues": 142,
+      "path": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/long.srt"
+    },
+    "short_1": {
+      "cues": 20,
+      "path": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/short_1.srt"
+    },
+    "short_2": {
+      "cues": 17,
+      "path": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/short_2.srt"
+    },
+    "short_3": {
+      "cues": 19,
+      "path": "/home/user/Quality_Episodes/lessplained/episodes/ep01/audio/short_3.srt"
+    }
+  },
+  "loops": {},
+  "scope": "Programmatic media QC; no claim of human real-time watching."
+}

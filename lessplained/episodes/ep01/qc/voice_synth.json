@@ -1,0 +1,90 @@
+{
+  "long": {
+    "path": "lessplained/episodes/ep01/audio/voice/long_voice_48k.wav",
+    "duration_s": 561.43,
+    "sample_rate": 48000,
+    "cue_count": 163,
+    "source_sha256": "437b5f144699dc1ed15f0cb567bbd77c9e8a8f1264caeb95a50d86d1f5c9b08a",
+    "synthesis_sha256": "65fadacf167a04dcb4c91870a8d6ca1ae80d99aff07c844b1e0274142a0257eb",
+    "synthesis_parameters": {
+      "voice": "am_michael",
+      "speed": 0.98,
+      "language": "en-us",
+      "trim": true,
+      "sentence_pause": 0.25,
+      "clause_pause": 0.1,
+      "inter_cue_pause": 0.25,
+      "output_sample_rate": 48000
+    },
+    "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+    "cue_level_audio_aligned": true,
+    "word_level_aligned": false,
+    "whisper_aligned": false
+  },
+  "short_1": {
+    "path": "lessplained/episodes/ep01/audio/voice/short_1_voice_48k.wav",
+    "duration_s": 55.28,
+    "sample_rate": 48000,
+    "cue_count": 28,
+    "source_sha256": "e8798aee930b4836e36e7eb3ffc55ef296899bdbb92f623c74b8ff91ad18b794",
+    "synthesis_sha256": "6bb240a51ca469bf82ced11c2bd230aa7da6c5e4ee54edc477272fe1269ae8d8",
+    "synthesis_parameters": {
+      "voice": "am_michael",
+      "speed": 0.98,
+      "language": "en-us",
+      "trim": true,
+      "sentence_pause": 0.0,
+      "clause_pause": 0.0,
+      "inter_cue_pause": 0.08,
+      "output_sample_rate": 48000
+    },
+    "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+    "cue_level_audio_aligned": true,
+    "word_level_aligned": false,
+    "whisper_aligned": false
+  },
+  "short_2": {
+    "path": "lessplained/episodes/ep01/audio/voice/short_2_voice_48k.wav",
+    "duration_s": 56.43,
+    "sample_rate": 48000,
+    "cue_count": 19,
+    "source_sha256": "5f35dd394e6b03eda317878508fe93100f43356a8a41b7c59658a5d5cf65090d",
+    "synthesis_sha256": "6bb240a51ca469bf82ced11c2bd230aa7da6c5e4ee54edc477272fe1269ae8d8",
+    "synthesis_parameters": {
+      "voice": "am_michael",
+      "speed": 0.98,
+      "language": "en-us",
+      "trim": true,
+      "sentence_pause": 0.0,
+      "clause_pause": 0.0,
+      "inter_cue_pause": 0.08,
+      "output_sample_rate": 48000
+    },
+    "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+    "cue_level_audio_aligned": true,
+    "word_level_aligned": false,
+    "whisper_aligned": false
+  },
+  "short_3": {
+    "path": "lessplained/episodes/ep01/audio/voice/short_3_voice_48k.wav",
+    "duration_s": 55.81,
+    "sample_rate": 48000,
+    "cue_count": 24,
+    "source_sha256": "c79ee7d0a21c808be46c84543356cfd58f2e0babcf2e4d434e31fce651651dd8",
+    "synthesis_sha256": "6bb240a51ca469bf82ced11c2bd230aa7da6c5e4ee54edc477272fe1269ae8d8",
+    "synthesis_parameters": {
+      "voice": "am_michael",
+      "speed": 0.98,
+      "language": "en-us",
+      "trim": true,
+      "sentence_pause": 0.0,
+      "clause_pause": 0.0,
+      "inter_cue_pause": 0.08,
+      "output_sample_rate": 48000
+    },
+    "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+    "cue_level_audio_aligned": true,
+    "word_level_aligned": false,
+    "whisper_aligned": false
+  }
+}

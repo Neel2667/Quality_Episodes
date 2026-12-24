@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "checks": {
+    "long": {
+      "scenes": 36,
+      "duration_s": 576,
+      "max_subshot_s": 7.448,
+      "painters": 36,
+      "timeline_end_s": 576,
+      "proof_frames": 36,
+      "min_hero_span": 0.8888888888888888,
+      "logo_frames": 36,
+      "caption_frames": 0,
+      "new_failures": 0
+    },
+    "short_1": {
+      "scenes": 8,
+      "duration_s": 55.279229,
+      "max_subshot_s": 3.455,
+      "painters": 8,
+      "timeline_end_s": 55.278999999999996,
+      "proof_frames": 16,
+      "min_hero_span": 0.8055555555555556,
+      "logo_frames": 16,
+      "caption_frames": 15,
+      "new_failures": 0
+    },
+    "short_2": {
+      "scenes": 8,
+      "duration_s": 56.431042,
+      "max_subshot_s": 3.527,
+      "painters": 8,
+      "timeline_end_s": 56.431000000000004,
+      "proof_frames": 16,
+      "min_hero_span": 0.8055555555555556,
+      "logo_frames": 16,
+      "caption_frames": 16,
+      "new_failures": 0
+    },
+    "short_3": {
+      "scenes": 8,
+      "duration_s": 55.813313,
+      "max_subshot_s": 3.488,
+      "painters": 8,
+      "timeline_end_s": 55.81400000000001,
+      "proof_frames": 16,
+      "min_hero_span": 0.8055555555555556,
+      "logo_frames": 16,
+      "caption_frames": 16,
+      "new_failures": 0
+    },
+    "coverage": {
+      "long": {
+        "illustrated_scene": 0.9747,
+        "text_dominant": 0.0253
+      },
+      "short_1": {
+        "illustrated_scene": 1
+      },
+      "short_2": {
+        "illustrated_scene": 1
+      },
+      "short_3": {
+        "illustrated_scene": 1
+      }
+    }
+  },
+  "scope": "Programmatic scene-graph and rendered-still geometry metadata only; not human real-time playback.",
+  "human_watch": false
+}

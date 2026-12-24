@@ -1,0 +1,1492 @@
+{
+  "key": "long",
+  "path": "lessplained/episodes/ep01/audio/voice/long_voice_48k.wav",
+  "sample_rate": 48000,
+  "duration_s": 561.434958,
+  "cue_count": 163,
+  "source_sha256": "437b5f144699dc1ed15f0cb567bbd77c9e8a8f1264caeb95a50d86d1f5c9b08a",
+  "synthesis_sha256": "65fadacf167a04dcb4c91870a8d6ca1ae80d99aff07c844b1e0274142a0257eb",
+  "synthesis_parameters": {
+    "voice": "am_michael",
+    "speed": 0.98,
+    "language": "en-us",
+    "trim": true,
+    "sentence_pause": 0.25,
+    "clause_pause": 0.1,
+    "inter_cue_pause": 0.25,
+    "output_sample_rate": 48000
+  },
+  "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+  "cue_level_audio_aligned": true,
+  "word_level_aligned": false,
+  "whisper_aligned": false,
+  "cues": [
+    {
+      "index": 1,
+      "spoken": "You trust a clock inside your skull every morning.",
+      "display": "You trust a clock inside your skull every morning.",
+      "start": 0.0,
+      "end": 2.969167,
+      "gap_before": 0.0,
+      "pause_after": 0.0
+    },
+    {
+      "index": 2,
+      "spoken": "You set an alarm.",
+      "display": "You set an alarm.",
+      "start": 3.219167,
+      "end": 4.367125,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 3,
+      "spoken": "You plan a day.",
+      "display": "You plan a day.",
+      "start": 4.617125,
+      "end": 5.689479,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 4,
+      "spoken": "You assume that clock ticks in exactly twenty-four hours.",
+      "display": "You assume that clock ticks in exactly 24 hours.",
+      "start": 5.939479,
+      "end": 9.196396,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 5,
+      "spoken": "Yet in nineteen sixty-two a frozen Alpine cave exposed twenty-five missing days that shouldn't exist.",
+      "display": "Yet in 1962 a frozen Alpine cave exposed 25 missing days that shouldn't exist.",
+      "start": 9.446396,
+      "end": 16.740292,
+      "gap_before": 0.25,
+      "pause_after": 0.6
+    },
+    {
+      "index": 6,
+      "spoken": "On July sixteenth, nineteen sixty-two, a twenty-three-year-old French geologist named Michel Siffre walked down into the Scarasson Abyss.",
+      "display": "On July sixteenth, 1962, a 23-year-old French geologist named Michel Siffre walked down into the Scarasson Abyss.",
+      "start": 17.340292,
+      "end": 27.252583,
+      "gap_before": 0.6,
+      "pause_after": 0.0
+    },
+    {
+      "index": 7,
+      "spoken": "A limestone cave in the Maritime Alps.",
+      "display": "A limestone cave in the Maritime Alps.",
+      "start": 27.502583,
+      "end": 30.128125,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 8,
+      "spoken": "One hundred and thirty metres deep.",
+      "display": "130 m deep.",
+      "start": 30.378125,
+      "end": 32.557083,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 9,
+      "spoken": "Cold, dark, and silent.",
+      "display": "Cold, dark, and silent.",
+      "start": 32.807083,
+      "end": 34.403146,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 10,
+      "spoken": "He carried food, a tent, and a scientific question.",
+      "display": "He carried food, a tent, and a scientific question.",
+      "start": 34.653146,
+      "end": 38.068042,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 11,
+      "spoken": "He left his watch on the surface.",
+      "display": "He left his watch on the surface.",
+      "start": 38.318042,
+      "end": 40.196875,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 12,
+      "spoken": "He lived down there for sixty-three days.",
+      "display": "He lived down there for 63 days.",
+      "start": 40.446875,
+      "end": 42.694417,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 13,
+      "spoken": "He slept when he felt tired.",
+      "display": "He slept when he felt tired.",
+      "start": 42.944417,
+      "end": 44.644979,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 14,
+      "spoken": "He ate when he felt hungry.",
+      "display": "He ate when he felt hungry.",
+      "start": 44.894979,
+      "end": 46.554187,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 15,
+      "spoken": "He had no sun, no clock, no schedule.",
+      "display": "He had no sun, no clock, no schedule.",
+      "start": 46.804187,
+      "end": 49.377854,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 16,
+      "spoken": "And when the team finally called him up on September fourteenth, he swore it was still August twentieth.",
+      "display": "And when the team finally called him up on September fourteenth, he swore it was still August twentieth.",
+      "start": 49.627854,
+      "end": 55.688896,
+      "gap_before": 0.25,
+      "pause_after": 0.8
+    },
+    {
+      "index": 17,
+      "spoken": "Twenty-five days.",
+      "display": "25 days.",
+      "start": 56.488896,
+      "end": 57.666146,
+      "gap_before": 0.8,
+      "pause_after": 0.0
+    },
+    {
+      "index": 18,
+      "spoken": "Gone.",
+      "display": "Gone.",
+      "start": 57.916146,
+      "end": 58.515208,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 19,
+      "spoken": "He had lost an entire month inside his own head.",
+      "display": "He had lost an entire month inside his own head.",
+      "start": 58.765208,
+      "end": 61.796292,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 20,
+      "spoken": "But here is the part that should bother you.",
+      "display": "But here is the part that should bother you.",
+      "start": 62.046292,
+      "end": 64.354521,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 21,
+      "spoken": "Michel Siffre didn't have a brain injury.",
+      "display": "Michel Siffre didn't have a brain injury.",
+      "start": 64.604521,
+      "end": 67.176625,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 22,
+      "spoken": "He wasn't sick.",
+      "display": "He wasn't sick.",
+      "start": 67.426625,
+      "end": 68.445333,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 23,
+      "spoken": "He wasn't hallucinating.",
+      "display": "He wasn't hallucinating.",
+      "start": 68.695333,
+      "end": 70.205812,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 24,
+      "spoken": "He was healthy, young, and sharp.",
+      "display": "He was healthy, young, and sharp.",
+      "start": 70.455812,
+      "end": 72.284979,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 25,
+      "spoken": "So if a frozen cave could erase twenty-five days from a healthy man in nineteen sixty-two, what is your own clock actually doing right now, while you sit in a lit room, trusting it completely?",
+      "display": "So if a frozen cave could erase 25 days from a healthy man in 1962, what is your own clock actually doing right now, while you sit in a lit room, trusting it completely?",
+      "start": 72.534979,
+      "end": 85.254375,
+      "gap_before": 0.25,
+      "pause_after": 0.6
+    },
+    {
+      "index": 26,
+      "spoken": "Most people would guess twenty-four hours exactly.",
+      "display": "Most people would guess 24 hours exactly.",
+      "start": 85.854375,
+      "end": 88.694146,
+      "gap_before": 0.6,
+      "pause_after": 0.0
+    },
+    {
+      "index": 27,
+      "spoken": "That is the obvious answer.",
+      "display": "That is the obvious answer.",
+      "start": 88.944146,
+      "end": 90.579708,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 28,
+      "spoken": "But it is wrong.",
+      "display": "But it is wrong.",
+      "start": 90.829708,
+      "end": 91.803479,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 29,
+      "spoken": "Your internal clock does not run on twenty-four hours.",
+      "display": "Your internal clock does not run on 24 hours.",
+      "start": 92.053479,
+      "end": 95.511979,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 30,
+      "spoken": "It runs on twenty-four point one eight hours.",
+      "display": "It runs on 24.18 hours.",
+      "start": 95.761979,
+      "end": 98.438104,
+      "gap_before": 0.25,
+      "pause_after": 0.7
+    },
+    {
+      "index": 31,
+      "spoken": "That is twenty-four hours and eleven minutes.",
+      "display": "That is 24 hours and 11 minutes.",
+      "start": 99.138104,
+      "end": 101.745292,
+      "gap_before": 0.7,
+      "pause_after": 0.0
+    },
+    {
+      "index": 32,
+      "spoken": "Every single day, without sunlight, your brain drifts late by roughly eleven minutes.",
+      "display": "Every single day, without sunlight, your brain drifts late by roughly 11 minutes.",
+      "start": 101.995292,
+      "end": 107.496833,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 33,
+      "spoken": "That number comes from a famous nineteen ninety-nine Harvard study led by Charles Czeisler.",
+      "display": "That number comes from a famous 1999 Harvard study led by Charles Czeisler.",
+      "start": 107.746833,
+      "end": 113.747021,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 34,
+      "spoken": "Twenty-four healthy people.",
+      "display": "Twenty-four healthy people.",
+      "start": 113.997021,
+      "end": 115.573396,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 35,
+      "spoken": "Eleven young men, thirteen older adults.",
+      "display": "Eleven young men, thirteen older adults.",
+      "start": 115.823396,
+      "end": 118.691604,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 36,
+      "spoken": "They lived on an imposed twenty-eight-hour day, in forced desynchrony, so researchers could isolate the true internal period.",
+      "display": "They lived on an imposed twenty-eight-hour day, in forced desynchrony, so researchers could isolate the true internal period.",
+      "start": 118.941604,
+      "end": 127.456396,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 37,
+      "spoken": "The result was twenty-four point one eight hours, plus or minus zero point zero four.",
+      "display": "The result was 24.18 hours, plus or minus zero point zero four.",
+      "start": 127.706396,
+      "end": 133.822313,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 38,
+      "spoken": "Both age groups.",
+      "display": "Both age groups.",
+      "start": 134.072313,
+      "end": 135.367771,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 39,
+      "spoken": "The same clock.",
+      "display": "The same clock.",
+      "start": 135.617771,
+      "end": 136.716062,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 40,
+      "spoken": "Earlier estimates had guessed closer to twenty-five hours.",
+      "display": "Earlier estimates had guessed closer to 25 hours.",
+      "start": 136.966062,
+      "end": 140.356771,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 41,
+      "spoken": "The real number is slightly shorter.",
+      "display": "The real number is slightly shorter.",
+      "start": 140.606771,
+      "end": 142.615021,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 42,
+      "spoken": "Still not twenty-four.",
+      "display": "Still not twenty-four.",
+      "start": 142.865021,
+      "end": 144.232458,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 43,
+      "spoken": "So your brain is not a clock.",
+      "display": "So your brain is not a clock.",
+      "start": 144.482458,
+      "end": 146.249271,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 44,
+      "spoken": "It is a clock that runs slow.",
+      "display": "It is a clock that runs slow.",
+      "start": 146.499271,
+      "end": 148.261687,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 45,
+      "spoken": "And it only keeps time because something outside you resets it every day.",
+      "display": "And it only keeps time because something outside you resets it every day.",
+      "start": 148.511687,
+      "end": 153.226042,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 46,
+      "spoken": "That something is light.",
+      "display": "That something is light.",
+      "start": 153.476042,
+      "end": 154.805813,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 47,
+      "spoken": "Back to the cave.",
+      "display": "Back to the cave.",
+      "start": 155.055813,
+      "end": 156.160979,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 48,
+      "spoken": "Siffre's body didn't just lose track of dates.",
+      "display": "Siffre's body didn't just lose track of dates.",
+      "start": 156.410979,
+      "end": 158.974917,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 49,
+      "spoken": "It changed how he experienced time itself.",
+      "display": "It changed how he experienced time itself.",
+      "start": 159.224917,
+      "end": 161.753083,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 50,
+      "spoken": "When researchers asked him to count from one to one hundred and twenty, it took him five minutes.",
+      "display": "When researchers asked him to count from one to one hundred and twenty, it took him five minutes.",
+      "start": 162.003083,
+      "end": 167.656667,
+      "gap_before": 0.25,
+      "pause_after": 0.7
+    },
+    {
+      "index": 51,
+      "spoken": "Five minutes.",
+      "display": "Five minutes.",
+      "start": 168.356667,
+      "end": 169.300417,
+      "gap_before": 0.7,
+      "pause_after": 0.0
+    },
+    {
+      "index": 52,
+      "spoken": "He thought it was two.",
+      "display": "He thought it was two.",
+      "start": 169.550417,
+      "end": 170.744042,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 53,
+      "spoken": "His sense of duration had stretched.",
+      "display": "His sense of duration had stretched.",
+      "start": 170.994042,
+      "end": 173.053521,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 54,
+      "spoken": "His sleep and wake cycle drifted to roughly twenty-four and a half hours.",
+      "display": "His sleep and wake cycle drifted to roughly twenty-four and a half hours.",
+      "start": 173.303521,
+      "end": 177.863188,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 55,
+      "spoken": "Without the sun, his brain quietly did its own thing.",
+      "display": "Without the sun, his brain quietly did its own thing.",
+      "start": 178.113188,
+      "end": 181.499896,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 56,
+      "spoken": "And that is the core idea.",
+      "display": "And that is the core idea.",
+      "start": 181.749896,
+      "end": 183.388208,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 57,
+      "spoken": "Your brain has a master clock.",
+      "display": "Your brain has a master clock.",
+      "start": 183.638208,
+      "end": 185.468042,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 58,
+      "spoken": "It sits in a tiny cluster of neurons called the suprachiasmatic nucleus, or SCN, just above the optic chiasm.",
+      "display": "It sits in a tiny cluster of neurons called the suprachiasmatic nucleus, or SCN, just above the optic chiasm.",
+      "start": 185.718042,
+      "end": 194.3205,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 59,
+      "spoken": "About ten thousand neurons per side.",
+      "display": "About ten thousand neurons per side.",
+      "start": 194.5705,
+      "end": 196.890187,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 60,
+      "spoken": "It is the conductor of your entire body.",
+      "display": "It is the conductor of your entire body.",
+      "start": 197.140187,
+      "end": 199.639521,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 61,
+      "spoken": "But a conductor needs a signal.",
+      "display": "But a conductor needs a signal.",
+      "start": 199.889521,
+      "end": 201.677771,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 62,
+      "spoken": "And the signal does not come from the part of your eye you use to see.",
+      "display": "And the signal does not come from the part of your eye you use to see.",
+      "start": 201.927771,
+      "end": 205.685688,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 63,
+      "spoken": "This is the strange part.",
+      "display": "This is the strange part.",
+      "start": 205.935688,
+      "end": 207.564063,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 64,
+      "spoken": "You have a second visual system.",
+      "display": "You have a second visual system.",
+      "start": 207.814063,
+      "end": 209.574458,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 65,
+      "spoken": "It does not make images.",
+      "display": "It does not make images.",
+      "start": 209.824458,
+      "end": 211.593125,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 66,
+      "spoken": "It only measures light.",
+      "display": "It only measures light.",
+      "start": 211.843125,
+      "end": 213.293125,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 67,
+      "spoken": "In two thousand and two, scientists discovered cells in the retina called intrinsically photosensitive retinal ganglion cells.",
+      "display": "In two thousand and two, scientists discovered cells in the retina called intrinsically photosensitive retinal ganglion cells.",
+      "start": 213.543125,
+      "end": 222.378979,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 68,
+      "spoken": "ipRGCs.",
+      "display": "ipRGCs.",
+      "start": 222.628979,
+      "end": 224.093813,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 69,
+      "spoken": "They contain a pigment called melanopsin.",
+      "display": "They contain a pigment called melanopsin.",
+      "start": 224.343813,
+      "end": 226.766708,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 70,
+      "spoken": "And they are tuned to one colour.",
+      "display": "And they are tuned to one colour.",
+      "start": 227.016708,
+      "end": 228.727583,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 71,
+      "spoken": "Blue.",
+      "display": "Blue.",
+      "start": 228.977583,
+      "end": 229.586125,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 72,
+      "spoken": "Around four hundred and eighty nanometres.",
+      "display": "Around 480 nm.",
+      "start": 229.836125,
+      "end": 232.625687,
+      "gap_before": 0.25,
+      "pause_after": 0.6
+    },
+    {
+      "index": 73,
+      "spoken": "When blue light hits those cells, they send a direct line to the SCN.",
+      "display": "When blue light hits those cells, they send a direct line to the SCN.",
+      "start": 233.225687,
+      "end": 237.725479,
+      "gap_before": 0.6,
+      "pause_after": 0.0
+    },
+    {
+      "index": 74,
+      "spoken": "Not through the image-forming path.",
+      "display": "Not through the image-forming path.",
+      "start": 237.975479,
+      "end": 239.926437,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 75,
+      "spoken": "A private channel.",
+      "display": "A private channel.",
+      "start": 240.176437,
+      "end": 241.340479,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 76,
+      "spoken": "Its only job is to tell your brain whether the world is bright.",
+      "display": "Its only job is to tell your brain whether the world is bright.",
+      "start": 241.590479,
+      "end": 245.433146,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 77,
+      "spoken": "That signal is what resets your clock every morning.",
+      "display": "That signal is what resets your clock every morning.",
+      "start": 245.683146,
+      "end": 248.712354,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 78,
+      "spoken": "Now think about what that means.",
+      "display": "Now think about what that means.",
+      "start": 248.962354,
+      "end": 250.678646,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 79,
+      "spoken": "If those cells are damaged, or missing, the brain never gets the reset.",
+      "display": "If those cells are damaged, or missing, the brain never gets the reset.",
+      "start": 250.928646,
+      "end": 255.420771,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 80,
+      "spoken": "The clock runs on its own slow rhythm.",
+      "display": "The clock runs on its own slow rhythm.",
+      "start": 255.670771,
+      "end": 257.825333,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 81,
+      "spoken": "And that is exactly what happens in many totally blind people.",
+      "display": "And that is exactly what happens in many totally blind people.",
+      "start": 258.075333,
+      "end": 261.982,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 82,
+      "spoken": "More than half of totally blind individuals develop a condition called Non-Twenty-Four-Hour Sleep-Wake Disorder.",
+      "display": "More than half of totally blind individuals develop a condition called Non-Twenty-Four-Hour Sleep-Wake Disorder.",
+      "start": 262.232,
+      "end": 269.951375,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 83,
+      "spoken": "Their clock never locks to the day.",
+      "display": "Their clock never locks to the day.",
+      "start": 270.201375,
+      "end": 272.19275,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 84,
+      "spoken": "They drift.",
+      "display": "They drift.",
+      "start": 272.44275,
+      "end": 273.292562,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 85,
+      "spoken": "They sleep at odd hours.",
+      "display": "They sleep at odd hours.",
+      "start": 273.542562,
+      "end": 275.183958,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 86,
+      "spoken": "They fight their own biology every single day.",
+      "display": "They fight their own biology every single day.",
+      "start": 275.433958,
+      "end": 278.604917,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 87,
+      "spoken": "So the clock is real.",
+      "display": "So the clock is real.",
+      "start": 279.104917,
+      "end": 280.499604,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 88,
+      "spoken": "It is fragile.",
+      "display": "It is fragile.",
+      "start": 280.749604,
+      "end": 281.812479,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 89,
+      "spoken": "And it is light-driven.",
+      "display": "And it is light-driven.",
+      "start": 282.062479,
+      "end": 283.438896,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 90,
+      "spoken": "But the modern world has a problem.",
+      "display": "But the modern world has a problem.",
+      "start": 283.688896,
+      "end": 285.669271,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 91,
+      "spoken": "We spend our days indoors, under weak light, and our nights staring at bright blue screens.",
+      "display": "We spend our days indoors, under weak light, and our nights staring at bright blue screens.",
+      "start": 285.919271,
+      "end": 291.612396,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 92,
+      "spoken": "In two thousand and eleven, a study led by Joshua Gooley compared two groups.",
+      "display": "In 2011, a study led by Joshua Gooley compared two groups.",
+      "start": 292.112396,
+      "end": 297.408313,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 93,
+      "spoken": "One slept in dim light, about three lux.",
+      "display": "One slept in dim light, about three lux.",
+      "start": 297.658313,
+      "end": 300.359688,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 94,
+      "spoken": "The other was exposed to room light around two hundred lux in the evening.",
+      "display": "The other was exposed to room light around two hundred lux in the evening.",
+      "start": 300.609688,
+      "end": 304.987292,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 95,
+      "spoken": "The bright-light group suppressed their melatonin by about seventy-one percent.",
+      "display": "The bright-light group suppressed their melatonin by about 71%.",
+      "start": 305.237292,
+      "end": 309.812687,
+      "gap_before": 0.25,
+      "pause_after": 0.7
+    },
+    {
+      "index": 96,
+      "spoken": "And their melatonin onset shifted by roughly ninety minutes.",
+      "display": "And their melatonin onset shifted by roughly 90 minutes.",
+      "start": 310.512688,
+      "end": 314.206604,
+      "gap_before": 0.7,
+      "pause_after": 0.0
+    },
+    {
+      "index": 97,
+      "spoken": "For context, full daylight is around ten thousand lux.",
+      "display": "For context, full daylight is around 10,000 lux.",
+      "start": 314.456604,
+      "end": 318.158146,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 98,
+      "spoken": "Your living room at night is a biological signal, and your brain reads it as day.",
+      "display": "Your living room at night is a biological signal, and your brain reads it as day.",
+      "start": 318.408146,
+      "end": 323.762854,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 99,
+      "spoken": "This is where the cave story and your life finally meet.",
+      "display": "This is where the cave story and your life finally meet.",
+      "start": 324.262854,
+      "end": 327.647208,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 100,
+      "spoken": "Your clock wants to drift late by eleven minutes a day.",
+      "display": "Your clock wants to drift late by 11 minutes a day.",
+      "start": 327.897208,
+      "end": 331.144833,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 101,
+      "spoken": "Sunlight pulls it back.",
+      "display": "Sunlight pulls it back.",
+      "start": 331.394833,
+      "end": 332.843437,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 102,
+      "spoken": "Indoor light, especially blue light at night, confuses it.",
+      "display": "Indoor light, especially blue light at night, confuses it.",
+      "start": 333.093437,
+      "end": 336.547167,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 103,
+      "spoken": "And the result is a mismatch that researchers call social jet lag.",
+      "display": "And the result is a mismatch that researchers call social jet lag.",
+      "start": 336.797167,
+      "end": 341.069646,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 104,
+      "spoken": "The term was coined by Till Roenneberg and his colleagues.",
+      "display": "The term was coined by Till Roenneberg and his colleagues.",
+      "start": 341.569646,
+      "end": 344.673146,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 105,
+      "spoken": "It describes the gap between your biological clock and your social clock.",
+      "display": "It describes the gap between your biological clock and your social clock.",
+      "start": 344.923146,
+      "end": 349.6735,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 106,
+      "spoken": "Work, school, alarms.",
+      "display": "Work, school, alarms.",
+      "start": 349.9235,
+      "end": 351.341,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 107,
+      "spoken": "In a two thousand and twelve study of more than sixty-five thousand people, about eighty percent of employed people relied on an alarm clock.",
+      "display": "In a two thousand and twelve study of more than sixty-five thousand people, about eighty percent of employed people relied on an alarm clock.",
+      "start": 351.591,
+      "end": 360.994104,
+      "gap_before": 0.25,
+      "pause_after": 0.6
+    },
+    {
+      "index": 108,
+      "spoken": "That is not a coincidence.",
+      "display": "That is not a coincidence.",
+      "start": 361.594104,
+      "end": 363.256188,
+      "gap_before": 0.6,
+      "pause_after": 0.0
+    },
+    {
+      "index": 109,
+      "spoken": "That is a population living slightly out of phase with its own biology.",
+      "display": "That is a population living slightly out of phase with its own biology.",
+      "start": 363.506188,
+      "end": 368.302271,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 110,
+      "spoken": "And the cost is not just feeling tired.",
+      "display": "And the cost is not just feeling tired.",
+      "start": 368.552271,
+      "end": 370.956687,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 111,
+      "spoken": "In two thousand and twenty, the World Health Organization's cancer agency reaffirmed that night shift work involving circadian disruption is classified as Group Two-A.",
+      "display": "In 2020, the World Health Organization's cancer agency reaffirmed that night shift work involving circadian disruption is classified as Group Two-A.",
+      "start": 371.206687,
+      "end": 383.077063,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 112,
+      "spoken": "Probably carcinogenic to humans.",
+      "display": "Probably carcinogenic to humans.",
+      "start": 383.577063,
+      "end": 385.942563,
+      "gap_before": 0.5,
+      "pause_after": 0.8
+    },
+    {
+      "index": 113,
+      "spoken": "That is a serious label.",
+      "display": "That is a serious label.",
+      "start": 386.742563,
+      "end": 388.180792,
+      "gap_before": 0.8,
+      "pause_after": 0.0
+    },
+    {
+      "index": 114,
+      "spoken": "It does not mean night shifts definitely cause cancer.",
+      "display": "It does not mean night shifts definitely cause cancer.",
+      "start": 388.430792,
+      "end": 391.539417,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 115,
+      "spoken": "It means the evidence is strong enough to take seriously.",
+      "display": "It means the evidence is strong enough to take seriously.",
+      "start": 391.789417,
+      "end": 394.857583,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 116,
+      "spoken": "So how did we even learn all this?",
+      "display": "So how did we even learn all this?",
+      "start": 395.107583,
+      "end": 397.111375,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 117,
+      "spoken": "The answer is part experiment, part accident, and part stubborn curiosity.",
+      "display": "The answer is part experiment, part accident, and part stubborn curiosity.",
+      "start": 397.361375,
+      "end": 402.393687,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 118,
+      "spoken": "Siffre went back underground.",
+      "display": "Siffre went back underground.",
+      "start": 402.643687,
+      "end": 404.347896,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 119,
+      "spoken": "In nineteen seventy-two, he spent two hundred and five days in Midnight Cave, Texas.",
+      "display": "In 1972, he spent 205 days in Midnight Cave, Texas.",
+      "start": 404.597896,
+      "end": 410.256521,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 120,
+      "spoken": "This time NASA was watching.",
+      "display": "This time NASA was watching.",
+      "start": 410.506521,
+      "end": 412.318979,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 121,
+      "spoken": "They wanted to know how isolation would affect astronauts.",
+      "display": "They wanted to know how isolation would affect astronauts.",
+      "start": 412.568979,
+      "end": 415.912458,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 122,
+      "spoken": "And Siffre's days stretched even further.",
+      "display": "And Siffre's days stretched even further.",
+      "start": 416.162458,
+      "end": 418.349333,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 123,
+      "spoken": "He lived on a roughly thirty-six-hour cycle.",
+      "display": "He lived on a roughly thirty-six-hour cycle.",
+      "start": 418.599333,
+      "end": 421.375583,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 124,
+      "spoken": "Thirty-six hours.",
+      "display": "Thirty-six hours.",
+      "start": 421.625583,
+      "end": 422.901542,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 125,
+      "spoken": "His mind and body had built a whole new day.",
+      "display": "His mind and body had built a whole new day.",
+      "start": 423.151542,
+      "end": 425.995125,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 126,
+      "spoken": "Meanwhile, other scientists were peeling the clock apart at the molecular level.",
+      "display": "Meanwhile, other scientists were peeling the clock apart at the molecular level.",
+      "start": 426.245125,
+      "end": 430.908083,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 127,
+      "spoken": "In twenty seventeen, Jeffrey Hall, Michael Rosbash, and Michael Young won the Nobel Prize in Physiology or Medicine.",
+      "display": "In 2017, Jeffrey Hall, Michael Rosbash, and Michael Young won the Nobel Prize in Physiology or Medicine.",
+      "start": 431.158083,
+      "end": 439.504042,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 128,
+      "spoken": "They discovered the molecular gears.",
+      "display": "They discovered the molecular gears.",
+      "start": 440.004042,
+      "end": 442.060417,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 129,
+      "spoken": "In fruit flies, PER, TIM, and DBT form a feedback loop.",
+      "display": "In fruit flies, PER, TIM, and DBT form a feedback loop.",
+      "start": 442.310417,
+      "end": 446.598583,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 130,
+      "spoken": "In mammals and humans, a related loop uses CLOCK and BMAL1 to activate PER and CRY genes inside nearly every cell of your body.",
+      "display": "In mammals and humans, a related loop uses CLOCK/BMAL1 to activate PER/CRY genes inside nearly every cell of your body.",
+      "start": 446.848583,
+      "end": 456.985313,
+      "gap_before": 0.25,
+      "pause_after": 0.6
+    },
+    {
+      "index": 131,
+      "spoken": "You do not have one clock.",
+      "display": "You do not have one clock.",
+      "start": 457.585312,
+      "end": 459.166521,
+      "gap_before": 0.6,
+      "pause_after": 0.0
+    },
+    {
+      "index": 132,
+      "spoken": "You have billions, and the SCN keeps them in time.",
+      "display": "You have billions, and the SCN keeps them in time.",
+      "start": 459.416521,
+      "end": 462.746646,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 133,
+      "spoken": "So what actually happened to Michel Siffre in that cave?",
+      "display": "So what actually happened to Michel Siffre in that cave?",
+      "start": 462.996646,
+      "end": 466.03375,
+      "gap_before": 0.25,
+      "pause_after": 0.7
+    },
+    {
+      "index": 134,
+      "spoken": "His clock did exactly what it was built to do.",
+      "display": "His clock did exactly what it was built to do.",
+      "start": 466.73375,
+      "end": 469.481146,
+      "gap_before": 0.7,
+      "pause_after": 0.0
+    },
+    {
+      "index": 135,
+      "spoken": "It ran at its own natural pace.",
+      "display": "It ran at its own natural pace.",
+      "start": 469.731146,
+      "end": 471.780813,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 136,
+      "spoken": "Twenty-four hours and change.",
+      "display": "24 hours and change.",
+      "start": 472.030813,
+      "end": 473.854646,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 137,
+      "spoken": "With no sunlight to reset it, the drift accumulated.",
+      "display": "With no sunlight to reset it, the drift accumulated.",
+      "start": 474.104646,
+      "end": 477.497187,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 138,
+      "spoken": "Day after day.",
+      "display": "Day after day.",
+      "start": 477.747187,
+      "end": 478.745521,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 139,
+      "spoken": "Eleven minutes at a time.",
+      "display": "11 minutes at a time.",
+      "start": 478.995521,
+      "end": 480.628354,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 140,
+      "spoken": "Until his calendar and the world's calendar no longer agreed.",
+      "display": "Until his calendar and the world's calendar no longer agreed.",
+      "start": 481.128354,
+      "end": 485.238771,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 141,
+      "spoken": "He did not lose twenty-five days.",
+      "display": "He did not lose 25 days.",
+      "start": 485.488771,
+      "end": 487.642458,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 142,
+      "spoken": "He gained twenty-five days of evidence that your brain is not a clock.",
+      "display": "He gained 25 days of evidence that your brain is not a clock.",
+      "start": 487.892458,
+      "end": 492.079313,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 143,
+      "spoken": "It is a clock that needs the sun.",
+      "display": "It is a clock that needs the sun.",
+      "start": 492.329313,
+      "end": 494.308729,
+      "gap_before": 0.25,
+      "pause_after": 0.5
+    },
+    {
+      "index": 144,
+      "spoken": "And that changes how you should think about your own day.",
+      "display": "And that changes how you should think about your own day.",
+      "start": 494.808729,
+      "end": 498.083146,
+      "gap_before": 0.5,
+      "pause_after": 0.0
+    },
+    {
+      "index": 145,
+      "spoken": "Morning light is not decoration.",
+      "display": "Morning light is not decoration.",
+      "start": 498.333146,
+      "end": 500.474667,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 146,
+      "spoken": "It is a signal.",
+      "display": "It is a signal.",
+      "start": 500.724667,
+      "end": 501.78775,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 147,
+      "spoken": "A reset.",
+      "display": "A reset.",
+      "start": 502.03775,
+      "end": 502.906417,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 148,
+      "spoken": "A daily correction that keeps your billion tiny clocks in sync.",
+      "display": "A daily correction that keeps your billion tiny clocks in sync.",
+      "start": 503.156417,
+      "end": 506.877625,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 149,
+      "spoken": "When you wake up, get outside.",
+      "display": "When you wake up, get outside.",
+      "start": 507.127625,
+      "end": 508.839646,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 150,
+      "spoken": "Let blue light hit those hidden sensors.",
+      "display": "Let blue light hit those hidden sensors.",
+      "start": 509.089646,
+      "end": 511.416354,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 151,
+      "spoken": "Let your SCN know the day has started.",
+      "display": "Let your SCN know the day has started.",
+      "start": 511.666354,
+      "end": 514.205312,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 152,
+      "spoken": "And at night, dim the screens.",
+      "display": "And at night, dim the screens.",
+      "start": 514.455312,
+      "end": 516.131958,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 153,
+      "spoken": "Give your brain the dark it evolved to expect.",
+      "display": "Give your brain the dark it evolved to expect.",
+      "start": 516.381958,
+      "end": 519.021167,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 154,
+      "spoken": "The cave taught us something simple and unsettling.",
+      "display": "The cave taught us something simple and unsettling.",
+      "start": 519.271167,
+      "end": 522.154667,
+      "gap_before": 0.25,
+      "pause_after": 0.6
+    },
+    {
+      "index": 155,
+      "spoken": "You are not running on twenty-four hours.",
+      "display": "You are not running on 24 hours.",
+      "start": 522.754667,
+      "end": 525.117292,
+      "gap_before": 0.6,
+      "pause_after": 0.0
+    },
+    {
+      "index": 156,
+      "spoken": "You are running on twenty-four hours and eleven minutes, and you are only keeping time because the sun keeps correcting you.",
+      "display": "You are running on 24 hours and 11 minutes, and you are only keeping time because the sun keeps correcting you.",
+      "start": 525.367292,
+      "end": 532.872333,
+      "gap_before": 0.25,
+      "pause_after": 0.8
+    },
+    {
+      "index": 157,
+      "spoken": "So the next time you feel out of sync, remember Michel Siffre.",
+      "display": "So the next time you feel out of sync, remember Michel Siffre.",
+      "start": 533.672333,
+      "end": 537.426833,
+      "gap_before": 0.8,
+      "pause_after": 0.0
+    },
+    {
+      "index": 158,
+      "spoken": "Your clock is not broken.",
+      "display": "Your clock is not broken.",
+      "start": 537.676833,
+      "end": 539.329604,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 159,
+      "spoken": "It is just honest.",
+      "display": "It is just honest.",
+      "start": 539.579604,
+      "end": 540.867875,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 160,
+      "spoken": "And it has been telling you the truth all along.",
+      "display": "And it has been telling you the truth all along.",
+      "start": 541.117875,
+      "end": 543.568771,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 161,
+      "spoken": "If you had to live by your own clock, with no sun and no schedule, how many days would you lose in a month?",
+      "display": "If you had to live by your own clock, with no sun and no schedule, how many days would you lose in a month?",
+      "start": 543.818771,
+      "end": 550.896333,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 162,
+      "spoken": "Tell me in the comments.",
+      "display": "Tell me in the comments.",
+      "start": 551.146333,
+      "end": 552.35825,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    },
+    {
+      "index": 163,
+      "spoken": "And if you want to see what happens when a man spends two hundred and five days underground while NASA watches, the full ten-minute story is right here.",
+      "display": "And if you want to see what happens when a man spends 205 days underground while NASA watches, the full ten-minute story is right here.",
+      "start": 552.60825,
+      "end": 561.434958,
+      "gap_before": 0.25,
+      "pause_after": 0.0
+    }
+  ]
+}

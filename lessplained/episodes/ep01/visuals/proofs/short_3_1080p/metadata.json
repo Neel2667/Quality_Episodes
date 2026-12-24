@@ -1,0 +1,568 @@
+[
+  {
+    "file": "S3_01_S3_01a_1.74.jpg",
+    "t": 1.744,
+    "scene": "S3_01",
+    "shot": "S3_01a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 354.9800109863281,
+        "h": 50.4,
+        "text": "25 DAYS MISSING"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "1962, a phone",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_01_S3_01b_5.23.jpg",
+    "t": 5.232,
+    "scene": "S3_01",
+    "shot": "S3_01b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "cave exposed 25",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_02_S3_02a_8.72.jpg",
+    "t": 8.721,
+    "scene": "S3_02",
+    "shot": "S3_02a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 359.80999755859375,
+        "h": 50.4,
+        "text": "NASA WATCHING"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "outside.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_02_S3_02b_12.21.jpg",
+    "t": 12.209,
+    "scene": "S3_02",
+    "shot": "S3_02b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "63 days.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_03_S3_03a_15.70.jpg",
+    "t": 15.697,
+    "scene": "S3_03",
+    "shot": "S3_03a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 168.5500030517578,
+        "h": 50.4,
+        "text": "63 DAYS"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "called, he swore",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_03_S3_03b_19.19.jpg",
+    "t": 19.186,
+    "scene": "S3_03",
+    "shot": "S3_03b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "entire month.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_04_S3_04a_22.67.jpg",
+    "t": 22.674,
+    "scene": "S3_04",
+    "shot": "S3_04a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 220.9600067138672,
+        "h": 50.4,
+        "text": "NO CLOCK"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "In 1972, Siffre",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_04_S3_04b_26.16.jpg",
+    "t": 26.162,
+    "scene": "S3_04",
+    "shot": "S3_04b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Midnight Cave, Texas.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_05_S3_05a_29.65.jpg",
+    "t": 29.651,
+    "scene": "S3_05",
+    "shot": "S3_05a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 289.4599914550781,
+        "h": 50.4,
+        "text": "36-HOUR DAY"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "NASA was watching.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_05_S3_05b_33.14.jpg",
+    "t": 33.139,
+    "scene": "S3_05",
+    "shot": "S3_05b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Thirty-six.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_06_S3_06a_36.63.jpg",
+    "t": 36.627,
+    "scene": "S3_06",
+    "shot": "S3_06a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 244.19000244140625,
+        "h": 50.4,
+        "text": "NOBEL 2017"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "His mind built",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_06_S3_06b_40.12.jpg",
+    "t": 40.116,
+    "scene": "S3_06",
+    "shot": "S3_06b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "brain does not",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_07_S3_07a_43.60.jpg",
+    "t": 43.604,
+    "scene": "S3_07",
+    "shot": "S3_07a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 198.6999969482422,
+        "h": 50.4,
+        "text": "NEW DAY"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Rosbash, and Young",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_07_S3_07b_47.09.jpg",
+    "t": 47.092,
+    "scene": "S3_07",
+    "shot": "S3_07b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "Prize for the",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_08_S3_08a_50.58.jpg",
+    "t": 50.581,
+    "scene": "S3_08",
+    "shot": "S3_08a",
+    "composition": "macro",
+    "heroBox": {
+      "x": 87.37200000000001,
+      "y": 371.4600000000001,
+      "w": 908.2799999999997,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444442,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 252.6699981689453,
+        "h": 50.4,
+        "text": "FULL STORY"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "You have billions.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S3_08_S3_08b_54.07.jpg",
+    "t": 54.069,
+    "scene": "S3_08",
+    "shot": "S3_08b",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "that, let us",
+      "alpha": 1
+    },
+    "endBadgeBox": {
+      "x": 216,
+      "y": 1026.6000000000001,
+      "w": 648,
+      "h": 145.8,
+      "text": "end_badge"
+    },
+    "subscribeBox": null
+  }
+]

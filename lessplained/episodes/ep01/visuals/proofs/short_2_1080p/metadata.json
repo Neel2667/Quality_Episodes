@@ -1,0 +1,568 @@
+[
+  {
+    "file": "S2_01_S2_01a_1.76.jpg",
+    "t": 1.7635,
+    "scene": "S2_01",
+    "shot": "S2_01a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 347.7200012207031,
+        "h": 50.4,
+        "text": "HIDDEN SENSOR"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "light sensors that",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_01_S2_01b_5.29.jpg",
+    "t": 5.2905,
+    "scene": "S2_01",
+    "shot": "S2_01b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "your brain loses",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_02_S2_02a_8.82.jpg",
+    "t": 8.8175,
+    "scene": "S2_02",
+    "shot": "S2_02a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 282.6199951171875,
+        "h": 50.4,
+        "text": "MELANOPSIN"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "They are called",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_02_S2_02b_12.34.jpg",
+    "t": 12.3445,
+    "scene": "S2_02",
+    "shot": "S2_02b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "tuned to blue",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_03_S2_03a_15.87.jpg",
+    "t": 15.871500000000001,
+    "scene": "S2_03",
+    "shot": "S2_03a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 269.7200012207031,
+        "h": 50.4,
+        "text": "480 NM BLUE"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "They do not",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_03_S2_03b_19.40.jpg",
+    "t": 19.398500000000002,
+    "scene": "S2_03",
+    "shot": "S2_03b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "When blue light",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_04_S2_04a_22.93.jpg",
+    "t": 22.9255,
+    "scene": "S2_04",
+    "shot": "S2_04a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 392.2799987792969,
+        "h": 50.4,
+        "text": "PRIVATE CHANNEL"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "A private channel.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_04_S2_04b_26.45.jpg",
+    "t": 26.4525,
+    "scene": "S2_04",
+    "shot": "S2_04b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "is the suprachiasmatic",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_05_S2_05a_29.98.jpg",
+    "t": 29.9795,
+    "scene": "S2_05",
+    "shot": "S2_05a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 329.95001220703125,
+        "h": 50.4,
+        "text": "MASTER CLOCK"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "above the optic",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_05_S2_05b_33.51.jpg",
+    "t": 33.5055,
+    "scene": "S2_05",
+    "shot": "S2_05b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "If those cells",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_06_S2_06a_37.03.jpg",
+    "t": 37.0325,
+    "scene": "S2_06",
+    "shot": "S2_06a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 293.5799865722656,
+        "h": 50.4,
+        "text": "NEVER LOCKS"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "More than half",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_06_S2_06b_40.56.jpg",
+    "t": 40.5595,
+    "scene": "S2_06",
+    "shot": "S2_06b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "people develop Non-Twenty-Four-Hour",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_07_S2_07a_44.09.jpg",
+    "t": 44.0865,
+    "scene": "S2_07",
+    "shot": "S2_07a",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 270.0199890136719,
+        "h": 50.4,
+        "text": "LIGHT RESET"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "It is fragile.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_07_S2_07b_47.61.jpg",
+    "t": 47.6135,
+    "scene": "S2_07",
+    "shot": "S2_07b",
+    "composition": "macro",
+    "heroBox": {
+      "x": 88.88400000000007,
+      "y": 371.4600000000001,
+      "w": 908.28,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444444,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "screens are not",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_08_S2_08a_51.14.jpg",
+    "t": 51.1405,
+    "scene": "S2_08",
+    "shot": "S2_08a",
+    "composition": "macro",
+    "heroBox": {
+      "x": 87.37200000000001,
+      "y": 371.4600000000001,
+      "w": 908.2799999999997,
+      "h": 908.28
+    },
+    "heroSpan": 0.9344444444444442,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [
+      {
+        "x": 86.4,
+        "y": 307.2,
+        "w": 252.6699981689453,
+        "h": 50.4,
+        "text": "FULL STORY"
+      }
+    ],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "a biological signal.",
+      "alpha": 1
+    },
+    "endBadgeBox": null,
+    "subscribeBox": null
+  },
+  {
+    "file": "S2_08_S2_08b_54.67.jpg",
+    "t": 54.667500000000004,
+    "scene": "S2_08",
+    "shot": "S2_08b",
+    "composition": "wide",
+    "heroBox": {
+      "x": 148.5,
+      "y": 434.1,
+      "w": 783,
+      "h": 782.9999999999999
+    },
+    "heroSpan": 0.8055555555555556,
+    "logoBox": {
+      "x": 48.6,
+      "y": 96,
+      "w": 97.2,
+      "h": 97.2
+    },
+    "labelBoxes": [],
+    "captionBox": {
+      "x": 43.2,
+      "y": 1420.8,
+      "w": 842.4,
+      "h": 153.5999999999999,
+      "text": "the hidden signal:",
+      "alpha": 1
+    },
+    "endBadgeBox": {
+      "x": 216,
+      "y": 1026.6000000000001,
+      "w": 648,
+      "h": 145.8,
+      "text": "end_badge"
+    },
+    "subscribeBox": null
+  }
+]

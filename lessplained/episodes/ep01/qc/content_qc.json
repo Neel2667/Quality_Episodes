@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "checks": {
+    "short_1": {
+      "opening_word": "in",
+      "final_clause": "So if you ever feel your time slipping, let us rewind all the way back to the moment when",
+      "final_word": "when",
+      "declared_bridge": "when",
+      "declared_next_word": "in",
+      "declared_handoff": "when in",
+      "actual_handoff": "when in",
+      "verbal_loop_pass": true,
+      "human_listen_required": true
+    },
+    "short_2": {
+      "opening_word": "your",
+      "final_clause": "So when the light returns, remember the hidden signal: the secret is that",
+      "final_word": "that",
+      "declared_bridge": "that",
+      "declared_next_word": "your",
+      "declared_handoff": "that your",
+      "actual_handoff": "that your",
+      "verbal_loop_pass": true,
+      "human_listen_required": true
+    },
+    "short_3": {
+      "opening_word": "on",
+      "final_clause": "So if the cave could stretch a day like that, let us rewind to the moment when",
+      "final_word": "when",
+      "declared_bridge": "when",
+      "declared_next_word": "on",
+      "declared_handoff": "when on",
+      "actual_handoff": "when on",
+      "verbal_loop_pass": true,
+      "human_listen_required": true
+    },
+    "long_molecular_wording": {
+      "pass": true,
+      "fly_per_tim_dbt_sentence": true,
+      "mammalian_clock_bmal1_per_cry_sentence": true,
+      "conflating_sentence_present": false,
+      "old_wording_present": false
+    }
+  },
+  "failures": [],
+  "scope": "Editorial content checks; not a substitute for source verification or human listening."
+}

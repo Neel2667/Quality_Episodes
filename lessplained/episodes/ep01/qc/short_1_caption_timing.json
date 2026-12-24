@@ -1,0 +1,277 @@
+{
+  "key": "short_1",
+  "path": "lessplained/episodes/ep01/audio/voice/short_1_voice_48k.wav",
+  "sample_rate": 48000,
+  "duration_s": 55.279229,
+  "cue_count": 28,
+  "source_sha256": "e8798aee930b4836e36e7eb3ffc55ef296899bdbb92f623c74b8ff91ad18b794",
+  "synthesis_sha256": "6bb240a51ca469bf82ced11c2bd230aa7da6c5e4ee54edc477272fe1269ae8d8",
+  "synthesis_parameters": {
+    "voice": "am_michael",
+    "speed": 0.98,
+    "language": "en-us",
+    "trim": true,
+    "sentence_pause": 0.0,
+    "clause_pause": 0.0,
+    "inter_cue_pause": 0.08,
+    "output_sample_rate": 48000
+  },
+  "timing_method": "individual Kokoro cue PCM duration; 48 kHz sample-accurate timing",
+  "cue_level_audio_aligned": true,
+  "word_level_aligned": false,
+  "whisper_aligned": false,
+  "cues": [
+    {
+      "index": 1,
+      "spoken": "In nineteen sixty-two, a geologist expected two months inside a frozen cave.",
+      "display": "In 1962, a geologist expected two months inside a frozen cave.",
+      "start": 0.0,
+      "end": 5.694,
+      "gap_before": 0.0,
+      "pause_after": 0.0
+    },
+    {
+      "index": 2,
+      "spoken": "Then swore it was August twentieth.",
+      "display": "Then swore it was August twentieth.",
+      "start": 5.774,
+      "end": 7.709271,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 3,
+      "spoken": "Michel Siffre was twenty-three.",
+      "display": "Michel Siffre was 23.",
+      "start": 7.789271,
+      "end": 9.708292,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 4,
+      "spoken": "He walked into the Scarasson Abyss in the Alps.",
+      "display": "He walked into the Scarasson Abyss in the Alps.",
+      "start": 9.788292,
+      "end": 12.374875,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 5,
+      "spoken": "No watch.",
+      "display": "No watch.",
+      "start": 12.454875,
+      "end": 13.363542,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 6,
+      "spoken": "No sun.",
+      "display": "No sun.",
+      "start": 13.443542,
+      "end": 14.231875,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 7,
+      "spoken": "No clock.",
+      "display": "No clock.",
+      "start": 14.311875,
+      "end": 15.240562,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 8,
+      "spoken": "He lived there for sixty-three days.",
+      "display": "He lived there for 63 days.",
+      "start": 15.320562,
+      "end": 17.294521,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 9,
+      "spoken": "On September fourteenth, the team called him up.",
+      "display": "On September fourteenth, the team called him up.",
+      "start": 17.374521,
+      "end": 20.254229,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 10,
+      "spoken": "He answered.",
+      "display": "He answered.",
+      "start": 20.334229,
+      "end": 21.201458,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 11,
+      "spoken": "And he said it was August twentieth.",
+      "display": "And he said it was August twentieth.",
+      "start": 21.281458,
+      "end": 23.194458,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 12,
+      "spoken": "Twenty-five days.",
+      "display": "25 days.",
+      "start": 23.274458,
+      "end": 24.451708,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 13,
+      "spoken": "Gone.",
+      "display": "Gone.",
+      "start": 24.531708,
+      "end": 25.130771,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 14,
+      "spoken": "An entire month, lost inside his head.",
+      "display": "An entire month, lost inside his head.",
+      "start": 25.210771,
+      "end": 27.978896,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 15,
+      "spoken": "But here is the strange part.",
+      "display": "But here is the strange part.",
+      "start": 28.058896,
+      "end": 29.786896,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 16,
+      "spoken": "He was healthy.",
+      "display": "He was healthy.",
+      "start": 29.866896,
+      "end": 30.831292,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 17,
+      "spoken": "Sharp.",
+      "display": "Sharp.",
+      "start": 30.911292,
+      "end": 31.598146,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 18,
+      "spoken": "So what happened?",
+      "display": "So what happened?",
+      "start": 31.678146,
+      "end": 32.761375,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 19,
+      "spoken": "His internal clock simply ran on its own.",
+      "display": "His internal clock simply ran on its own.",
+      "start": 32.841375,
+      "end": 35.376583,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 20,
+      "spoken": "Without sunlight, it drifted.",
+      "display": "Without sunlight, it drifted.",
+      "start": 35.456583,
+      "end": 37.115875,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 21,
+      "spoken": "Not by hours.",
+      "display": "Not by hours.",
+      "start": 37.195875,
+      "end": 38.354333,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 22,
+      "spoken": "By days.",
+      "display": "By days.",
+      "start": 38.434333,
+      "end": 39.300208,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 23,
+      "spoken": "Your brain does not tick in twenty-four hours.",
+      "display": "Your brain does not tick in 24 hours.",
+      "start": 39.380208,
+      "end": 42.070708,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 24,
+      "spoken": "It runs a little late.",
+      "display": "It runs a little late.",
+      "start": 42.150708,
+      "end": 43.547354,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 25,
+      "spoken": "Every day.",
+      "display": "Every day.",
+      "start": 43.627354,
+      "end": 44.488458,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 26,
+      "spoken": "Michel Siffre did not lose twenty-five days.",
+      "display": "Michel Siffre did not lose 25 days.",
+      "start": 44.568458,
+      "end": 47.522521,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 27,
+      "spoken": "He proved they were never truly there.",
+      "display": "He proved they were never truly there.",
+      "start": 47.602521,
+      "end": 49.661854,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    },
+    {
+      "index": 28,
+      "spoken": "So if you ever feel your time slipping, let us rewind all the way back to the moment when",
+      "display": "So if you ever feel your time slipping, let us rewind all the way back to the moment when",
+      "start": 49.741854,
+      "end": 55.279229,
+      "gap_before": 0.08,
+      "pause_after": 0.0
+    }
+  ]
+}

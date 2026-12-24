@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "videos": {
+    "long": {
+      "path": "lessplained/episodes/ep01/previews/long_preview_960x540.mp4",
+      "width": 960,
+      "height": 540,
+      "fps": 24,
+      "duration_s": 576.0,
+      "scene_duration_s": 576.0,
+      "frames_rendered": 13824,
+      "bytes": 79218377,
+      "captions": false,
+      "render_log": "lessplained/episodes/ep01/qc/preview_long_render.log",
+      "encode_log": "lessplained/episodes/ep01/qc/preview_long_encode.log"
+    },
+    "short_1": {
+      "path": "lessplained/episodes/ep01/previews/short_1_preview_540x960.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "duration_s": 55.291667,
+      "scene_duration_s": 55.279229,
+      "frames_rendered": 1327,
+      "bytes": 7485521,
+      "captions": true,
+      "render_log": "lessplained/episodes/ep01/qc/preview_short_1_render.log",
+      "encode_log": "lessplained/episodes/ep01/qc/preview_short_1_encode.log"
+    },
+    "short_2": {
+      "path": "lessplained/episodes/ep01/previews/short_2_preview_540x960.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "duration_s": 56.431042,
+      "scene_duration_s": 56.431042,
+      "frames_rendered": 1355,
+      "bytes": 7327276,
+      "captions": true,
+      "render_log": "lessplained/episodes/ep01/qc/preview_short_2_render.log",
+      "encode_log": "lessplained/episodes/ep01/qc/preview_short_2_encode.log"
+    },
+    "short_3": {
+      "path": "lessplained/episodes/ep01/previews/short_3_preview_540x960.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "duration_s": 55.833333,
+      "scene_duration_s": 55.813313,
+      "frames_rendered": 1340,
+      "bytes": 7177990,
+      "captions": true,
+      "render_log": "lessplained/episodes/ep01/qc/preview_short_3_render.log",
+      "encode_log": "lessplained/episodes/ep01/qc/preview_short_3_encode.log"
+    }
+  },
+  "failures": [],
+  "scope": "Programmatic preview render/probe checks; not human real-time playback."
+}
